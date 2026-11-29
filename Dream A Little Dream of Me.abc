@@ -11,5 +11,7 @@ V:2 cleft=treble stems=down
 K:G
 V:1 %1
 g4 fgfe | g4 f4 | g4 fgfe | (3^g2b2g2 =f2 e2 |
+V:2 %1
+G,2 [GB]2
 V:1 %1
 a4 =gage | (3a2g2_e2 g4 |[1 d=ega b2 e'2 | d8 :|
