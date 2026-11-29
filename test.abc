@@ -17,6 +17,6 @@ V:1
 V:2
 C,CE,C F,CA,C | E,CG,C  D,CG,B, | C,CE,C F,CA,C | E,CG,C  D,CG,B, |
 V:1
-(c>B cd/e/) (g>a g2) | (ab/c'/ a>f) g2 g2 | (f>a) f2 (e>d e2) | (df) (dc/B/) (c3 ^f) |
+(c>B cd/e/) (g>a g2) | (ab/c'/ a>f) g2 g2 | (f>a) f2 (e>d e2) | (df) (dc/B/) !fermata!c4 |
 V:2
 C,CG,C E,B,G,B, | F,CA,C E,B,G,B, | D,A,F,A, C,G,E,G, | B,,G,F,G, C,CG,C |
