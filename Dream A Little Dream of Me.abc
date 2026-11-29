@@ -9,4 +9,7 @@ Q:1/4=100
 V:1 cleft=treble stems=up
 V:2 cleft=treble stems=down
 K:G
-g4 fgfe | g4 f4 | 
+V:1 %1
+g4 fgfe | g4 f4 | g4 fgfe | (3^g2b2g2 =f2 e2 |
+V:1 %1
+a4 =gage | (3a2
