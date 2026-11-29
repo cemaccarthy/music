@@ -5,6 +5,7 @@ C:Arr. Bri & Chris
 M:4/4
 L:1/8
 Q:1/4=100
+%%swing
 %%score (1 2)
 V:1 cleft=treble stems=up
 V:2 cleft=treble stems=down
@@ -12,6 +13,6 @@ K:G
 V:1 %1
 g4 fgfe | g4 f4 | g4 fgfe | (3^g2b2g2 =f2 e2 |
 V:2 %1
-G,2 [EB]2 B,2 [Ed]2 |
+G,2 [EG]2 B,2 [EG]2 | 
 V:1 %1
 a4 =gage | (3a2g2_e2 g4 |[1 d=ega b2 e'2 | d8 :|
