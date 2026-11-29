@@ -1,0 +1,16 @@
+X:1
+T:I. 
+C:
+M:3/2
+L:1/8
+Q:1/2=120
+%%score [ 1 | 2 | 3 | 4 ]
+V:1 cleft=treble
+%%instrument violin
+V:2 cleft=treble
+%%instrument violin
+V:3 cleft=alto
+%%instrument viola
+V:4 cleft=bass
+%%instrument cell0
+K:Eb
