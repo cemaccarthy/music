@@ -14,6 +14,7 @@
   "Brahms String Quartet No. 1, Mov. 1 (conflict).abc": -496.5,
   "Brahms String Quartet No. 1, Mov. 1.abc": -496.5,
   "Clarinet Quintet.abc": -406,
+  "Dream A Little Dream of Me.abc": -498,
   "Gary's Room.abc": -105,
   "I Want to Be Happy.abc": -28,
   "I. Andante moderato.abc": -91,
@@ -82,6 +83,10 @@
   "Clarinet Quintet.abc": [
    1795701485,
    1795701485
+  ],
+  "Dream A Little Dream of Me.abc": [
+   1795929525,
+   1795929618
   ],
   "Gary's Room.abc": [
    1795720775,
