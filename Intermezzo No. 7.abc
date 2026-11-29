@@ -1,0 +1,18 @@
+X:1
+T:Intermezzo No. 7
+C:Christopher MacCarthy
+M:2/4
+L:1/8
+Q:1/4=90
+%%score {1 | 2}
+V:1 cleft=treble
+V:2 cleft=bass
+K:D
+V:1 %1
+!-!F2 .F z | !-!F2 .F.G | !-!F2 .F z |[1 (FE).D.E :|[2 (FE) D.F/.G/ ] |
+V:2 %1
+[D,,D,] z .[F,D]z/.E,/ | [B,,,B,,]A, .[F,D]z/.C,/ | [D,,D,] z .[F,D]z/.E,/ |[1 [B,,,B,,]A, .F,z/.C,/ :|[2 [B,,,B,,]A, .F,z/.C,/ ] | 
+V:1 %2
+.A/.B/A- A/.B/.A | .d/.c/B- B/.A/.F | .A/.B/A- A/.B/.A/.G/ | .F/.A/F- F/.F/.E/.D/ |
+V:2 %2
+[D,,D,] z .[F,D]z/.E,/ | [B,,,B,,]A, .[F,D]z/.C,/ | [D,,D,] z .[F,D]z/.E,/ | [B,,,B,,]A, .F,z/.C,/ |

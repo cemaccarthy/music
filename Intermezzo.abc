@@ -1,0 +1,26 @@
+%%sysstaffsep 55
+%%staffsep 65
+X:1
+T:Intermezzo
+T:No. 5
+P:Piano
+C:Christopher MacCarthy
+M:4/8
+L:1/16
+Q:1/8=110
+%%score {1 | 2}
+V:1 cleft=treble
+V:2 cleft=bass
+K:Gb
+V:1 %1
+(GF).Ez !^!.Fz!tenuto!!^!B2|(GF)!^!.Ez !^!.Fz(!>!B!>!A)|
+V:2 %1
+!^!!tenuto!.G,,.G,!tenuto!.D,.G, !^!.C,.G,!tenuto!.D,.G,|!^!.G,,.G,!tenuto!.D,.G, !^!!tenuto!.C,G,!tenuto!.D,.G,|
+V:1 %2
+(!^!BG)!^!.Ez !^!.cz!tenuto!!^!d2|(!^!BG)!^!.Ez !>!.cz(!>!d!>!A):|
+V:2 %2
+!>!.E,,.E,!^!.B,,.E, !>!.A,,.E,!^!.B,,..E,|!>!.E,,.E,!^!.B,,.E, !>!.A,,.E,!^!.B,,..E,:|
+V:1
+!tenuto!(B2.d) z .B.d(BA)|!tenuto!(G2.B) z (GBAG)
+V:2
+!>!.G,,.G,!^!.D,.G, !>!.C,.G,!^!.D,.G,|!>!.G,,.G,!^!.D,.G, !>!.C,G,!^!.D,.G,|

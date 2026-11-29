@@ -1,0 +1,19 @@
+X:1
+T:Ballade No. 1
+T:For Solo Piano
+C:Christopher MacCarthy
+M:2/4
+L:1/16
+Q:1/4=100
+%%score {1|2}
+V:1 cleft=treble name="Piano"
+V:2 cleft=bass name="Piano"
+K:A
+V:1 %1
+!tenuto!C2|(F2zE) (F2zE)|((3F2G2D2 C2) z2|(F2zE) (F2zE)|
+V:2 %2
+z2|!tenuto!F,,2.C,.F, !tenuto!A,,2.C,.F,|!tenuto!F,,2.C,.F, !tenuto!A,,2!tenuto!F,2|!tenuto!F,,2.C,.F, !tenuto!A,,2.C,.F,|
+V:1 %2
+((3F2A2c2 A2) z2|(c2zA) (c2zA)|((3c2e2c2) ((3A2c2A2)|
+V:2 %2
+!tenuto!F,,2.C,.D, .[C,,C,]2.[E,,A,,]2|!tenuto![F,,F,]2.C,.F, !tenuto![G,,E,]2.C,.F,|!tenuto![A,,A,]2.C,.F, !tenuto![C,G,]2.C,.F,|

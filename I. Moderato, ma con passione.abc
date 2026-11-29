@@ -1,0 +1,27 @@
+X:1
+T:I. Moderato, ma con passione
+T:String Quartet No. 1, Op. 16
+P:Saxophone Quartet
+C:Hans Gàl
+C:Arr. Christopher MacCarthy
+M:4/4
+L:1/8
+Q:1/4=100
+%%score [ 1 | 2 | 3 | 4 ]
+V:1 cleft=treble name=Soprano
+%%instrument soprano saxophone
+V:2 cleft=treble name=Alto
+%%instrument alto saxophone
+V:3 cleft=treble name=Tenor
+%%instrument tenor saxophone
+V:4 cleft=bass name=baritone
+%%instrument baritone saxophone
+K:Ab
+V:1 %1
+!p! (A2>G2) (A3 F/G/) | (A2>G2) (A3 F/G/) | (A>c) f2 (e>f) e2 | B6 (B>c) |
+V:2 %1
+z8 | z8 | z2 !p! F>G A4 | (_GEB,E) D4 |
+V:3 %1
+z2 !p! (=E/F/E/F/) (=D/_E/D/E/) (C/_D/C/D/) | (=B,/C/B,/C/) (=E/F/E/F/) (=D/_E/D/E/) (C/_D/C/D/) | (=B,/C/B,/C/) (A,/_B,/A,/B,/) (C/D/C/D/) (E/F/E/F/) | (_G/A/G/A/) (_G/A/G/A/) (F/G/F/G/) (E/F/E/F/) |
+V:4 %1
+!p! F,,8 | F,,8 | (F,,2 D,,2) (A,,2 C,,2) | E,,2 (E,>_G,) B,4 |

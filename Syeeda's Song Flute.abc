@@ -1,0 +1,25 @@
+X:1
+T:Syeeda's Song Flute
+C:John Coltrane
+M:4/4
+L:1/8
+Q:1/4=190
+%%swing
+%%score {1 | 2}
+V:1 cleft=treble
+V:2 cleft=bass
+K:G
+V:1 %1
+z2 z .d2 z z2 | .B2 .B2 .B2 BG | .c2 .c2 cgfc | .B2 .B2 .B2 B=F |
+V:2 %1
+!^!.[F,,F,]2 !-![F,CE]2 !^!.[F,,F,]2 !-![D,,,D,,]2 | .[G,,G,]2 !-![D,B,]2 .[G,,G,]2 !-![D,B,]2 | .[_A,,_A,]2 !-![_E,F,C]2 .[_A,,_A,]2 !-![_E,F,C]2 | .[G,,G,]2 !-![D,B,]2 .[G,,G,]2 !-![D,B,]2 |
+V:1 %2
+.A2 .A2 ABcA | .B2 .B2 .B2 BG | .c2 .c2 cgfc | .B2 z2 z2 B/c/B/A/ |
+V:2 %2
+.[F,,F,]2 !-![C,D,A,]2 .[F,,F,]2 !-![C,D,A,]2 | .[G,,G,]2 !-![D,B,]2 .[G,,G,]2 !-![D,B,]2 | .[_A,,_A,]2 !-![_E,F,C]2 .[_A,,_A,]2 !-![_E,F,C]2 | .[G,,G,]2 !-![D,B,]2 .[G,,G,]2 !-![D,B,]2 |
+V:1 %3
+.^A2 z2 z2 dg- | g8- | g4 .g2 =fg- | g8- |
+V:2 %3
+.[F,,F,]2 !-![C,D,A,]2 .[F,,F,]2  [G,,G,][_A,,_A,] | .[_A,,_A,]2 z2 .[_A,,_A,]2 z2 |
+V:1 %4
+g4 .g2 =fg- |

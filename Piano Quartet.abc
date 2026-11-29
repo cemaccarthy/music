@@ -1,0 +1,20 @@
+X:1
+T:Piano Quartet
+T:II. Andante con moto
+M:4/4
+L:1/8
+Q:1/4=60
+%%score {(1 2)|(3 4)}
+V:1 cleft=treble
+V:2 cleft=treble
+V:3 cleft=bass
+V:4 cleft=bass
+K:D
+V:1 %1
+([A,F]>[F,D]) [G,E]2 ([A,F]>[F,D].[G,E]).[A,F]|([B,G]>[DB]) !tentuo!A2 (d>F) !tenuto!A2|
+V:4 %1
+(D,,A,,2) A,, (D,,A,,2) A,,|(D,,A,,2) A,, (D,,A,,2) A,,|
+V:1 %2
+(d>A.B).c (d>f) !tenuto!e2|(c>B) !tenuto!A2 (B>d.B).c|
+V:4 %2
+(D,,D,2) C, (B,,B,2) E,|(A,,A,2) E, (G,,G,2) G,|

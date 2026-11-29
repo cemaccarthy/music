@@ -1,0 +1,28 @@
+%%sysstaffsep 55
+%%staffsep 65
+X:1
+T:Intermezzo
+T:No. 5
+P:Piano
+C:Christopher MacCarthy
+M:4/8
+L:1/16
+Q:1/8=110
+%%score (1 2)
+V:1 cleft=treble
+%%instrument steel-string guitar
+V:2 cleft=treble
+%%instrument steel-string guitar
+K:Gb
+V:1 %1
+(gf).ez !^!.fz!tenuto!!^!b2|(gf)!^!.ez !^!.fz(!>!b!>!a)|
+V:2 %1
+!^!!tenuto!.G,.G!tenuto!.D.G !^!.C.G!tenuto!.D.G|!^!.G,.G!tenuto!.D.G !^!!tenuto!.CG!tenuto!.D.G|
+V:1 %2
+(!^!bg)!^!.ez !^!.c'z!tenuto!!^!d'2|(!^!bg)!^!.ez !>!.c'z(!>!d'!>!a):|
+V:2 %2
+!>!.E,.E!^!.B,.E !>!.A,.E!^!.B,..E|!>!.E,.E!^!.B,.E !>!.A,.E!^!.B,..E:|
+V:1
+!tenuto!(b2.d') z .b.d'(ba)|!tenuto!(g2.b) z (gbag)
+V:2
+!>!.G,.G!^!.D.G !>!.C.G!^!.D.G|!>!.G,.G!^!.D.G !>!.CG!^!.D.G|

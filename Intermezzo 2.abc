@@ -1,0 +1,19 @@
+X:1
+T:Intermezzo
+T:For Solo Piano
+C:Christopher MacCarthy
+M:2/4
+L:1/8
+Q:1/4=100
+%%score {1|2}
+V:1 cleft=treble name="Piano"
+V:2 cleft=bass name="Piano"
+K:D
+V:1 %1
+!tenuto!F2 .F z|!tenuto!F2 (.F.G)|!tenuto!F2 .F z|[1(FEDE):|
+V:2 %1
+!tenuto![D,,D,] z !>!.[F,D]z/!^!!tenuto!E,/|!tenuto![B,,,B,,]!tenuto!A, !>!.[F,D]z/!tenuto!!^!C,/|!tenuto![D,,D,] z !>!.[F,D]z/!^!!tenuto!E,/|[1!tenuto![B,,,B,,]!tenuto!A, !>!.[F,D]z/!tenuto!!^!C,/:|
+V:1 %2
+[2(FE D)(F/G/)]|!>!.A/.B/!tenuto!A- A/!>!.B/.A|!>!.d/.c/!tenuto!B- B/!>!.A/.F|!>!.A/.B/!tenuto!A- A/!>!.B/.A/!>!.G/|
+V:2 %2
+[2!tenuto![B,,,B,,]!tenuto!A, !>!.[F,D]z/!tenuto!!^!C,/]|!tenuto![D,,D,] z !>!.[F,D]z/!^!!tenuto!E,/|!tenuto![B,,,B,,]!tenuto!A, !>!.[F,D]z/!tenuto!!^!C,/|!tenuto![D,,D,] z !>!.[F,D]z/!^!!tenuto!E,/|

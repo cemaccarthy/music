@@ -1,0 +1,16 @@
+X:1
+T:II. – Opus No. 117
+T:Arranged for Solo Guitar
+C:Johannes Brahms
+C:Arr. Christopher MacCarthy
+M:3/8
+L:1/32
+Q:1/8=75
+%%score (1 2)
+V:1 cleft=treble stems=up
+V:2 cleft=treble stems=down
+K:Db
+V:1 %1
+(d cGCc | BFB,) z z3 (B cGCc | fBF) z z3 (f adAa | gdG) z z3 (d gcGg | fcF) z z3 (c fBFf |
+V:2 %1
+z !^!E2 z2 | !^!D2 z (=E, F,B,D) z !^!_E2 z2 | !^!D2 z (=A, B,FB) z !^!B,2 z2 | !^!E2 z (=A, B,DB) z !^!_A,2 z2 | !^!D2 z (=G, _A,CA) z !^!_G,2 z2 | 

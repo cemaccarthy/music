@@ -1,0 +1,32 @@
+X:1
+T:I Want to Be Happy
+C:Stan Getz
+M:2/2
+L:1/8
+Q:1/2=120
+%%swing
+%%score {1 | 2}
+V:1 cleft=treble stems=up
+V:2 cleft=bass stems=down
+K:F
+V:1 %1
+.A2 c4 .A2 | c3 c AA .c2 | .B2 c4 .B2 | c3 c BBcc |
+V:2 %1
+.F,2 .[CF]2 .B,,2 .[B,F]2 | .A,,2 .[G,A,F]2 .D,2 .[G,A,F]2 | .G,2 .[DF]2 .G,,2 .[DF]2 | .C,2 .[G,E]2 .G,,2 .[G,E]2 |
+V:1 %2
+.B2 c4 .B2 | a4 a3 f- | f4 z2 z g/_g/ | f_dcB A c3- |
+V:2 %2
+.G,2 z2 .G,,2 z2 | .C,2 z2 .C2 z2 | .F,2 z2 .D,2 z2 | .G,2 z2 .C,2 z2 |
+V:1 %3
+c2 .A2 c3 c | .A2 c4 .A2 | .B2 c4 .B2 | c3 c BB .c2 |
+V:2 %3
+F,2 z2 B,,2 z2 | A,,2 z2 D,2 z2 | G,2 z2 G,,2 z2 | C,2 z2 G,2 z2 |
+V:1 %4
+.B2 c4 .B2 | a3 d'/c'/ afdc | ef z2 z4 | z F GA cdf_e- |
+V:1 %5
+e4 f2 c2 | _e3 f- f4 | d4 .f2 dB- | B4 z4 | z A3 .c2 .A2 |
+V:1 %6
+c4 d3 G- | G4 z4 | z c2 c =BB ._B2 | .A2 c4 .A2 | c3 c AA .c2 |
+V:1 %7
+.B2 c4 .B2 | c3 c BB .c2 | .B2 C4 .B2 | z4 a4 | .f2 z2 z4
+V:1 %8

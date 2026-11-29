@@ -1,0 +1,15 @@
+X:1
+T:Gary's Room
+T:Arranged for Solo Piano
+C:Arr. Christopher MacCarthy
+M:4/4
+L:1/8
+Q:1/4=120
+%%score {1 | 2}
+V:1 cleft=treble
+V:2 cleft=bass
+K:Bb
+V:1 %1
+!-!c2 z (e !-!d2) z (f | gf).e.d (!-!c2 !-!d2) | !-!c2 z (e !-!d2) z (f | gf).e.b !-!g4 |
+V:2 %1
+(C,E,) .[G,C] z (G,,B,,) .[D,B,] z | (E,,B,,) .[E,G,] z (F,,C,) .[F,A,] z | (C,E,) .[G,C] z (G,,B,,) .[D,B,] z | (E,G,) .[B,E] z (D,G,) .[B,D] z |

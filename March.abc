@@ -1,0 +1,18 @@
+X:1
+T:March
+T:For Solo Piano
+C:Christopher MacCarthy
+M:4/4
+L:1/8
+Q:1/4=135
+%%score {1 | (2 3)}
+V:1 cleft=treble
+V:2 cleft=bass stems=up
+V:3 cleft=bass stems=down
+K:Eb
+V:1 %1
+!>!A2 .c z !>!A2 .c z | (A>.B)(A>.B) !-!A2 !>!.e z || (G>.A)(G>.A) (BAE.F) | (G>.E)(F>.D) (EGD)>.F
+V:2 %1
+!>![B,,F,]2 .[B,,F,] z !>![B,,F,]2 .[B,,F,] z | .[B,,F,]z.[B,,F,]z !-![C,E,]2 !>!.[B,,G,] z | z.[E,C]z.[E,C] z.[E,C]z.[D,A,] | z.[E,C]z.[E,C] z.[E,C]z.[C,G,] |
+V:3 %1
+!>!E,,2 .G,, z !>!E,,2 .E,, z | .E,,z.E,,z F,,2 !>!.E,, z | 

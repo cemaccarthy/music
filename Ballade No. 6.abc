@@ -1,0 +1,35 @@
+%%sysstaffsep 80
+%%staffsep 100
+X:1
+T:Ballade No. 6
+T:For Solo Piano
+C:Christopher MacCarthy
+M:2/4
+Q:1/4=100
+L:1/16
+%%score {(RHup RHdown)|(LHup LHdown)} 
+V:RHup clef=treble stem=up 
+V:RHdown clef=treble stem=down 
+V:LHup clef=bass stem=up 
+V:LHdown clef=bass stem=down
+K:E
+V:RHup
+.E2(GB) .G.B.G2 | .C2(GB) .G2.F2 |.E2(GB) .G.B.G2 | .C2(GB) .G2.F2 ||
+.B.cB2 -B.c.B2 | .e.dc2 -c.B.G2 | .B.cB2 -B.c.B2 | .G2(GB) .G2.F2 |
+.B.cB2 -B.c.B2 | .e.dc2 -c.B.G2 | .B.cB2 -B.c.B2 | .G2(GB) .G2.F2 ||
+.E2(GB) .G.B.G2 | .C2(GB) .G2.F2 |.E2(GB) .G.B.G2 | .C2(GB) .G2.F2 |]
+V:RHdown
+.B,2 z2 .B,2.B,2 | .G,2 z2 .B,2.D2 | .B,2 z2 .B,2.B,2 | .G,2 z2 .B,2.D2 ||
+ .G2 z2 .E2.G2 | .E2.G2 .E2.D2 | .G2 z2 .E2.G2 | .E2(EG) .D2.E2 | 
+.G2 z2 .E2.G2 | .E2.G2 .E2.D2 | .G2 z2 .E2.G2 | .E2(EG) .D2.E2 ||
+.B,2 z2 .B,2.B,2 | .G,2 z2 .B,2.D2 | .B,2 z2 .B,2.B,2 | .G,2 z2 .B,2.D2 |]
+V:LHup
+.E,2(G,F,) .E,2.G,2 | .C,2(E,G,) .D,2.B,2 | .E,2(G,F,) .E,2.G,2 | .C,2(E,G,) .D,2.F,2 ||
+.E,,G,A,B, .G,2 z2 | .C,.A,.G,.B, .C2 z2 | .E,,G,A,B, .G,2 z2 | .C2(ED) .B,2.D2 |
+.E,,G,A,B, .G,2 z2 | .C,.A,.G,.B, .C2 z2 | .E,,G,A,B, .G,2 z2 | .C2(ED) .B,2.D2 ||
+.E,2(G,F,) .E,2.G,2 | .C,2(E,G,) .D,2.B,2 | .E,2(G,F,) .E,2.G,2 | .C,2(E,G,) .D,2.F,2 |]
+V:LHdown
+.E,,2 z2 .B,,2 z2 | .C,,2 z2 .B,,2 z2 | .E,,2 z2 .B,,2 z2 | .C,,2 z2 .B,,2.G,,2 ||
+.E,,2 z2 .E,2 z2 | .C,2 z2 .G,2.B,,2 |.E,,2 z2 .E,2z.B,, | .C,2(E,G,) .D,2.B,2 |
+.E,,2 z2 .E,2 z2 | .C,2 z2 .G,2.B,,2 |.E,,2 z2 .E,2z.B,, | .C,2(E,G,) .D,2.B,2 ||
+.E,,2 z2 .B,,2 z2 | .C,,2 z2 .B,,2 z2 | .E,,2 z2 .B,,2 z2 | .C,,2 z2 .B,,2.G,,2 |]

@@ -1,0 +1,18 @@
+X:1
+T:Ugly Beauty
+C:Thelonious Monk
+M:3/4
+L:1/8
+Q:1/4=100
+%%score (1 2)
+V:1 cleft=treble stems=up
+V:2 cleft=treble stems=down
+K:Db
+V:1 %1
+|: =g4 f2 | =e3 (3=d/e/d/  _d=d | =g3 b af | c'4 b2 |
+V:2 %1
+|: !-!!^!=D2 .[Fc] z .[Fc] z | !-!!^!=G,2 .[=BF] z .[=BF] z | !-!!^!C2 .[F_d] z .[F_d] z | !-!!^!_B,2 .[Ed] z .[A,_Gd].[G,c] |
+V:1 %2
+a4 g2 | f4 A2 | d2 e4- | e4 z2 :|
+V:2 %2
+!-!!^!B,2 .[Ed] z .[Ed] z | !-!!^!A,2 .[Gd] z .[DG] z | !-!!^!A,2 .[Gd] z .[Gd] z | !-!!^!A,2 .[CA] z .[A,D] z :|

@@ -1,0 +1,23 @@
+%%sysstaffsep 65
+X:1
+T:Intermezzo No.3
+C:Christopher MacCarthy
+M:4/4
+L:1/8
+Q:1/4=130
+%%score {1 | 2}
+V:1 cleft=treble
+V:2 cleft=bass
+K:F
+V:1%1
+(FAdB) c4|(FAdB) cAGA|
+V:2 %1
+!^!F,.C!tenuto!A,.C !^!C,.C!tenuto!A,.C| !^!F,.C!tenuto!A,.C !^!C,.C!tenuto!A,.C| 
+V:1 %2
+(FAdB) c4|(FAdB) cAGA|
+V:2 %2
+!^!F,.C!tenuto!A,.C !^!C,.C!tenuto!A,.C| !^!F,.C!tenuto!A,.C !^!C,.C!tenuto!A,.C|
+V:1 %3
+FAGD F4|
+V:2 %3
+!^!!tenuto!D,.A,!tenuto!F,.A, !^!!tenuto!B,,.A,!tenuto!F,.A,|

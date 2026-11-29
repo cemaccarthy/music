@@ -1,0 +1,22 @@
+%%tuning G, C E A
+X:1
+T:I. Andante moderato 
+T:Op. 117
+C:Johannes Brahms
+M:6/8
+L:1/8
+Q:1/8=100
+%%score (1 2)
+V:1 cleft=treble stems=up
+%%instrument tenor-ukulele
+V:2 cleft=treble stems=down
+%%instrument tenor-ukulele
+K:Eb
+V:1
+B | [Ee]2 [Ee] [Ee]2 [Ee] | [Ee]2 [Ee] [Ee]2 [G,e] |
+V:2
+B | edc B2 A/G/ | FEG B2 c/d/ |
+V:1 %2
+[G,e]2 [G,e] [G,e]2 [B,e] | [B,e]2 [B,d] [Ee]2 E |
+V:2 %2
+edc B2 A/G/ | BE{G}F E3/2G/B/g/ |
