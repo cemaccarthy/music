@@ -15,6 +15,6 @@ C,CG,C E,B,G,B, | F,CA,C E,B,G,B, | D,A,F,A, C,G,E,G, | B,,G,F,G, C,CG,C |
 V:1
 g2 g2 f2 f2 | e2 e2 d4 | g2 g2 f2 f2 | e2 e2 d4 |
 V:2
-E,B,G,B, F,CA,C | E,B,A,B, 
+C,CA,C F,CA,C | E,C,A,C, D,A,G,A, |
 V:1
 c2 c2 g2 g2 | a2 a2 g4 | f2 f2 e2 e2 | d2 d2 c4 |
