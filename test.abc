@@ -9,7 +9,7 @@ V:1 cleft=treble
 V:2 cleft=bass
 K:C
 V:1
-(c>B cd/e/) (g>a g2) | (ab/c'/ a>f) (g>e g2) | (f/a/f/e/) (af) e2 e2 | d2 d2 c4 |
+(c>B cd/e/) (g>a g2) | (ab/c'/ a>f) (g>e g2) | (f/a/f/d/) (af) (e>d e2) | d2 d2 c4 |
 V:2
 C,CG,C E,B,G,B, | F,CA,C E,B,G,B, | D,A,F,A, C,G,E,G, | B,,G,F,G, C,CG,C |
 V:1
