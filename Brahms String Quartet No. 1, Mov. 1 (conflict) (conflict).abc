@@ -1,5 +1,6 @@
 X:1
-T:I. 
+T:I. Allegro
+T:String Quartwt
 C:
 M:3/2
 L:1/8
@@ -12,5 +13,5 @@ V:2 cleft=treble
 V:3 cleft=alto
 %%instrument viola
 V:4 cleft=bass
-%%instrument cell0
+%%instrument cello
 K:Eb
