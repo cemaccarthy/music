@@ -31,6 +31,6 @@ V:1 %5
 V:2 %5
 .C,,.G,.[G,,_E,].C, ._E,,._B,.[_B,,E,]._E,, | .F,,.F,.[C,_A,]._A,, ._E,,._B,.[_B,,_E,].G,, | ._A,,._A,.[_E,C].C, .G,,._E,.[_B,,_B,].G,, | .F,,.F,.[C,_A,]._A,, .C,,.G,.[G,,_E,]z |
 V:1 %6
-.gz.gz .fz.fz | (_e>f).e.c (d>_e).dz | .gz.gz .fz.fz | (_e>f).e.c dz_EF |
+.gz.gz .fz.fz | (_e>f).e.c (d>_e).dz | .gz.gz .fz.fz | (_e>f).e.c dEF |
 V:2 %6
 ._E,,._B,.[_B,,G,]z .D,,._A,.[_A,,F,] z | .C,,.G,.[G,,_E,]z B,,,.B,,.[G,,D,] C,,/D,,/ | ._E,,._B,.[_B,,G,]z .D,,._A,.[_A,,F,] z |
