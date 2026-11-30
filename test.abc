@@ -25,4 +25,4 @@ C,CG,C E,B,G,B, | F,CA,C E,B,G,B, | D,A,F,A, C,G,E,G, | B,,G,F,G, !fermata![G,E]
 V:1 %4
 .Cz.Cz .Gz.Gz | ._Az._Az Gz/(_B//A//).Gz) | .Fz.Fz ._Ez._Ez | (D>C).D._E C z z (_E/D/) |
 V:1 %5
-.C.B,.C._E .G.F.G._A
+.C.B,.C._E .G.F.G.D
