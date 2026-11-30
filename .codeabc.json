@@ -37,7 +37,8 @@
   "The Irish Washerwoman.abc": -496,
   "Ugly Beauty.abc": -66,
   "Untitled.abc": -55,
-  "test.abc": -499
+  "test (conflict).abc": -499,
+  "test.abc": -498.5
  },
  "times": {
   "Atomoxetine.abc": [
@@ -176,9 +177,13 @@
    1795768664,
    1795768664
   ],
-  "test.abc": [
+  "test (conflict).abc": [
    1795989929,
-   1796035598
+   1796035632
+  ],
+  "test.abc": [
+   1796035634,
+   1796035634
   ]
  }
 }
