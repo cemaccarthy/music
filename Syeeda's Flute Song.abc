@@ -11,5 +11,5 @@ K:G
 V:1 %1
 z8 | z8 | z8 |[1 z8 :|[2 z8 |
 V:2 %1
-z2 z [G,,G,] z2 z [D,G,B,] | z2 z [_A,,_A,] z2 z [_E,_G,C] |z2 z [G,,G,] z2 z [D,G,B,] |[1 z2 z [=F,,=F,] z2 z[C,_E,A,] :|[2 z2 z [=F,,-=F,-] [F,,F,]2[^F,,^F,] | 
-V:2 %2
+z2 z [G,,G,] z2 z [D,G,B,] | z2 z [_A,,_A,] z2 z [_E,_G,C] |z2 z [G,,G,] z2 z [D,G,B,] |[1 z2 z [=F,,=F,] z2 z[C,_E,A,] :|[2 z2 z [=F,,-=F,-] [F,,F,]4 |
+V:1 %2
