@@ -25,7 +25,7 @@ C,CG,C E,B,G,B, | F,CA,C E,B,G,B, | D,A,F,A, C,G,E,G, | B,,G,F,G, !fermata![G,E]
 V:1 %4
 .Cz.Cz .Gz.Gz | (_A>_B)._A.F (G>A).Gz) | .Fz.Fz ._Ez._Ez | (D>C).D._E C z z (_E/D/) |
 V:2 %4
-.C,,.G,.[G,,_E,]z ._E,,._B,.[_B,,E,]z | .F,,.C.[C,_A,]z ._E,,._B,.[_B,,_E,].G,, | ._A,,._A,.[_E,C].C, .G,,.G,.[_E,_B,]
+.C,,.G,.[G,,_E,]z ._E,,._B,.[_B,,E,]z | .F,,.C.[C,_A,]z ._E,,._B,.[_B,,_E,].G,, | ._A,,._A,.[_E,C].C, .G,,.F,.[_E,_B,]
 V:1 %5
 .C.B,.C._E .G._A.G.F |
 V:2 %5
