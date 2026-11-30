@@ -16,6 +16,7 @@
   "Dream A Little Dream of Me.abc": -498,
   "Gary's Room.abc": -105,
   "I Want to Be Happy.abc": -28,
+  "I'm a Little Teapot.abc": -502,
   "I. Andante moderato.abc": -91,
   "I. Moderato, ma con passione.abc": -10,
   "II. – Opus No. 117.abc": -153,
@@ -95,6 +96,10 @@
   "I Want to Be Happy.abc": [
    1795835527,
    1795874668
+  ],
+  "I'm a Little Teapot.abc": [
+   1796047590,
+   1796047590
   ],
   "I. Andante moderato.abc": [
    1795724382,
