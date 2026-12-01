@@ -11,4 +11,4 @@ V:1 cleft=treble
 V:2 cleft=bass
 K:G
 V:1 %1
-[A,F]>[F,D] [G,E]2
+[A,F]>[F,D] [G,E]2 [A,F]>
