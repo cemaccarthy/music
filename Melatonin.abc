@@ -3,7 +3,7 @@ T:Melatonin
 C:Christopher MacCarthy
 M:4/4
 L:1/8
-Q:1/4=120
+Q:1/4=110
 %%score {1 | 2}
 V:1 cleft=treble
 V:2 cleft=bass
@@ -11,4 +11,4 @@ K:Eb
 V:1 %1
 !-!A.c.c!-!B !-!c.B!-!Gz | !-!E.A.A!-!G .Az z2 | !-!B.f.f!-!e !-!f.d!-!Bz | !-!G.B.B!-!e .cz z2 |
 V:2 %1
-.C,.[G,C].[E,E].[G,C] .G,,.[G,C].[E,E].[G,C] |
+.C,.[G,C].[E,E].[G,C] .G,,.[G,C].[E,E].[G,C] | 
