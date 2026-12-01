@@ -1,8 +1,13 @@
 X:1
 T:Piano Quartet No. 1
+T:Arranged for Solo Piano
 C:Hans Gàl
 C:Arr. Christopher MacCarthy
 M:4/4
 L:1/8
 Q:1/4=100
-K:C
+%%score {1 | 2}
+V:1 cleft=treble
+V:2 cleft=bass
+K:G
+V:1 %1
