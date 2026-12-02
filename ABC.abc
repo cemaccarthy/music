@@ -9,10 +9,10 @@ V:1 cleft=treble
 V:2 cleft=bass
 K:Gb
 V:1 %1
-z G,D- DB,E- | EG,D- DB,E- | EG,D- DB,E- | EG,D- DB,E- |
+z (G,D- D)(B,E- | E)(G,D- D)(B,E- | E)(G,D- D)(B,E- | E)(G,D- D)(B,E- |
 V:2 %1
 G,,3 D,3 | G,,3 D,3 | E,,3 B,,3 | E,,3 B,,3 |
 V:1 %2
-EG,E AEB- | BG,E AEB- | BG,E AEB- | BG,E AdB :|
+E)(G,E A)(EB- | B)(G,E AE)(B- | BG,E AEB- | BG,E AdB :|
 V:2 %2
-C,,3 A,,3 | C,,3 A,,3 | D,,3 A,,3 | D,,3 A,,3 :|
+C,,3 A,,3 | C,,3 A,,3 | D,,3 B,,3 | D,,3 B,,3 :|
