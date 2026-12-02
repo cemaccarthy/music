@@ -9,7 +9,7 @@ V:1 cleft=treble
 V:2 cleft=bass
 K:Eb
 V:1 %1
-CB,G,B, C2 B,2 | CB,G,B, C2 B,2 | EGFE
+CB,.G,.B, C2 .B,2 | CB,.G,.B, C2 .B,2 | EG.F.E G2 E2 | EGFE G2 E2 |
 V:2 %1
 C,,2 .[G,,E,]2 F,,>^F,, .[G,,E,]B,,, | C,,2 .[G,,E,]2 F,,>^F,, .[G,,E,]B,,, | A,,,2 .[E,,C,]2 C,,>D,, .[E,,C,]2 | A,,,2 .[E,,C,]2 C,,>D,, .[E,,C,]2 |
 V:2 %2
