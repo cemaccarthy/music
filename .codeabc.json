@@ -15,6 +15,7 @@
   "Ballade No. 4.abc": -36,
   "Ballade No. 6.abc": -276,
   "Brahms String Quartet No. 1, Mov. 1.abc": -496.5,
+  "Breighann.abc": -511,
   "Clarinet Quintet.abc": -406,
   "Dream A Little Dream of Me.abc": -498,
   "Gary's Room.abc": -105,
@@ -97,6 +98,10 @@
   "Brahms String Quartet No. 1, Mov. 1.abc": [
    1795922053,
    1795922053
+  ],
+  "Breighann.abc": [
+   1796301256,
+   1796301269
   ],
   "Clarinet Quintet.abc": [
    1795701485,
