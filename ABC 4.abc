@@ -9,10 +9,10 @@ V:1 cleft=treble
 V:2 cleft=bass
 K:B
 V:1 %1
-FA | B2 B2 | F2 G2 | (3BcB GB | F2 G2 |
+FA |: B2 B2 | F2 G2 | (3BcB GB | F2 G2 |
 V:2 %1
-B,D, | [G,,G,].[D,B,][G,,G,].[D,B,] | [D,,D,].[F,B,][E,,E,].[D,B,] | [G,,G,].[D,B,][G,,G,].[D,B,] | [D,,D,].[F,B,][E,,E,].[D,B,] |
+B,D, |: [G,,G,].[D,B,][G,,G,].[D,B,] | [D,,D,].[F,B,][E,,E,].[D,B,] | [G,,G,].[D,B,][G,,G,].[D,B,] | [D,,D,].[F,B,][E,,E,].[D,B,] |
 V:1 %2
 d2 e2 | B3 d | e2 d2 | B3 A :|
 V:2 %2
-[D,,D,].[F,B,][C,,C,].[G,B,] | [B,,,B,,].[D,B,][F,,F,].[F,B,] | [D,,D,].[F,B,][C,,C,].[G,B,] |
+[D,,D,].[F,B,][C,,C,].[G,B,] | [B,,,B,,].[D,B,][F,,F,].[F,B,] | [D,,D,].[F,B,][C,,C,].[G,B,] | [B,,,B,,].[D,B,][F,,F,].[F,B,] :|
