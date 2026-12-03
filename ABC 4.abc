@@ -3,7 +3,7 @@ T:ABC 4
 C:Christopher MacCarthy
 M:2/4
 L:1/8
-Q:1/4=100
+Q:1/4=120
 %%score {1|2}
 V:1 cleft=treble
 V:2 cleft=bass
@@ -12,3 +12,5 @@ V:1 %1
 FA | B2 B2 | F2 G2 | (3BcB GB | F2 G2 |
 V:2 %1
 B,D, | [G,,G,].[D,B,][G,,G,].[D,B,] | [D,,D,].[F,B,][E,,E,].[D,B,] | [G,,G,].[D,B,][G,,G,].[D,B,] | [D,,D,].[F,B,][E,,E,].[D,B,] |
+V:1 %2
+d2 
