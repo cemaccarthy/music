@@ -46,6 +46,7 @@
   "Syeeda's Song Flute.abc": -21,
   "SzPD.abc": -6,
   "The Irish Washerwoman.abc": -496,
+  "The Jazz Man.abc": -512,
   "Ugly Beauty.abc": -66,
   "Untitled.abc": -55,
   "test.abc": -498.5
@@ -222,6 +223,10 @@
   "The Irish Washerwoman.abc": [
    1795526091,
    1795526091
+  ],
+  "The Jazz Man.abc": [
+   1796313138,
+   1796313190
   ],
   "Ugly Beauty.abc": [
    1795767014,
