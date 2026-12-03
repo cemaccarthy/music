@@ -13,6 +13,8 @@ V:2 cleft=bass
 K:Ab
 V:1 %1
 E4 | E2 =DE F2 G2 | A2 B2 c2 z c | B2 =A2 c2 B2 | _ABGA F4 |
+V:2
+
 V:1 %2
 F2 =EF G2 F2 | FFG=A B4 | G2 ^FG =A3 G | GG=A=B c4 |
 V:1 %3
