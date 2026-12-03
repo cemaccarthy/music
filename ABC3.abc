@@ -13,6 +13,6 @@ FGA c2 A | c2 A c2 A | BAG F2 A | F2 A F2 E |
 V:2 %1
 D,3 A,3 | A,,3 A,3 | E,3 C3 | C,3 C3 |
 V:1 %2
-FGA c2 A | c2 A c2 A | BAG F2 A | B2 A G2 E |
+FGA c2 A | c2 A c2 A | BAG F2 G | A2 G F2 G |
 V:2 %2
 D,3 A,3 | A,,3 A,3 | E,3 C3 | F,3 D3 |
