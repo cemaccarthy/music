@@ -12,4 +12,5 @@ V:1 cleft=treble
 V:2 cleft=bass
 K:Ab
 V:1 %1
-E4 | E2 =DE F2 G2 | A2 B2 c2 z c | B2 =A2 c2 B2 | _ABGA
+E4 | E2 =DE F2 G2 | A2 B2 c2 z c | B2 =A2 c2 B2 | _ABGA F4 |
+V:1 %2
