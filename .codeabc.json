@@ -22,6 +22,7 @@
   "Clarinet Quintet.abc": -406,
   "Dream A Little Dream of Me.abc": -498,
   "Gary's Room.abc": -105,
+  "Guitar Song.abc": -516,
   "I Want to Be Happy.abc": -28,
   "I'm a Little Teapot.abc": -502,
   "I. Andante moderato.abc": -91,
@@ -130,6 +131,10 @@
   "Gary's Room.abc": [
    1795720775,
    1795721602
+  ],
+  "Guitar Song.abc": [
+   1796322912,
+   1796322912
   ],
   "I Want to Be Happy.abc": [
    1795835527,
