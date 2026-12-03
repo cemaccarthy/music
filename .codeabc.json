@@ -4,6 +4,7 @@
  "pinned": [],
  "order": {
   "ABC.abc": -507,
+  "ABC2.abc": -510,
   "Atomoxetine.abc": -120,
   "Ba, Ba Black Sleep.abc": -503,
   "Ba, Ba, Black Sheep.abc": -501,
@@ -52,6 +53,10 @@
   "ABC.abc": [
    1796184933,
    1796185369
+  ],
+  "ABC2.abc": [
+   1796300851,
+   1796300956
   ],
   "Atomoxetine.abc": [
    1795720160,
