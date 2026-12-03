@@ -9,4 +9,6 @@ V:1 cleft=treble
 V:2 cleft=bass
 K:A
 V:1 %1
-FGA c2 A | c2 A c2 A | BAG F2 A | 
+FGA c2 A | c2 A c2 A | BAG F2 A | F2 A F2 E |
+V:2 %1
+
