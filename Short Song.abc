@@ -9,4 +9,5 @@ V:1 celft=treble
 V:2 cleft=bass
 K:E
 V:1 %1
-.E2 .B2 (G>E) .F2 | G>Bc>e .c2 .B2 | .c2 .c2 B>e .c2 | 
+.E2 .B2 (G>E) .F2 | G>Bc>e .c2 .B2 | .c2 .c2 B>e .c2 | e>ge>d .c2 .B2 |
+V:2 %1
