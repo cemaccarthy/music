@@ -3,7 +3,7 @@ T:String Quartet No. 14
 C:Antonìn Dvořák
 M:6/8
 L:1/8
-Q:1/4=100
+Q:1/3=60
 %%score [1|2|3|4]
 V:1 cleft=treble name=Violin
 %%instrument violin
@@ -15,4 +15,4 @@ V:4 cleft=bass name=Violincello
 %%instrument cello
 K:Cb
 V:4 %1
-A,,2 A,,/B,,/=G,,/A,,/ C,2
+(A,,2 A,,/B,,/=G,,/A,,/ C,2 A,,) | 
