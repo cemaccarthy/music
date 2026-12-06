@@ -11,7 +11,7 @@ V:3 cleft=alto name=Viola
 V:4 cleft=bass name=Violincello
 K:Cb
 V:2 %1
-z6 | z6 | E2 E//_F//
+z6 | z6 | E2 E//_F//=D//E//
 V:3 %1
 z6 | (A,2 A,//B,//=G,//A,// C2 A,-) | (A, _G,2) =D,E,-E,/G,/ | (G,=F,/E,/ =D,) [E,_C] z z |
 V:4 %1
