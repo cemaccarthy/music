@@ -7,6 +7,15 @@ M:4/4
 L:1/8
 Q:1/4=100
 %%score [1|2|3|4]
-V:1 cleft=treble name=flute
-
+V:1 cleft=treble name=Flute
+%%instrument flute
+V:2 cleft=treble name=Oboe
+%%instument oboe
+V:3 cleft==treble name=Clarinet
+%%instrument clarinet
+V:4 cleft=bass name=Bassoon
+%%instrument bassoon
 K:D
+V:4 %1
+
+
