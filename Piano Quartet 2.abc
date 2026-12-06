@@ -16,6 +16,6 @@ V:3 cleft==treble name=Clarinet
 V:4 cleft=bass name=Bassoon
 %%instrument bassoon
 K:D
-V:4 %1
-
+V:1 %1
+!p! !-!a'2 !-!a2
 
