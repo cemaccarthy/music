@@ -5,12 +5,13 @@ M:6/8
 L:1/8
 Q:1/4=100
 %%score [1|2|3|4]
-V:1 cleft=treble name=Violin 1
+V:1 cleft=treble name=Violin
 %%intstrument violin
-V:2 cleft=treble
-%%intstrument violin
-V:3 cleft=alto
+V:2 cleft=treble name=Violin
+%%intstrument violin 
+V:3 cleft=alto name=Viola
 %%intstrument viola
-V:4 cleft=bass
+V:4 cleft=bass name=Violincello
 %%intstrument cello
 K:Cb
+V:4 %1
