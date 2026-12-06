@@ -1,7 +1,16 @@
 X:1
 T:String Quartet No. 14
 C:Antonìn Dvořák
-M:6/4
+M:6/8
 L:1/8
 Q:1/4=100
-K:C
+%%score [1|2|3|4]
+V:1 cleft=treble name=Violin 1
+%%intstrument violin
+V:2 cleft=treble
+%%intstrument violin
+V:3 cleft=alto
+%%intstrument viola
+V:4 cleft=bass
+%%intstrument cello
+K:Cb
