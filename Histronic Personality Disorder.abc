@@ -1,7 +1,7 @@
 X:1
 T:Histronic Personality Disorder
 C:Christopher MacCarthy
-M:4/4
+M:2/4
 L:1/8
 Q:1/4=120
 %%score {1|2}
@@ -11,6 +11,6 @@ K:Gb
 V:1 %1
 (B2 G2) | d3 B | (cd).c.B | (G2 A2) |
 V:2 %1
-.G,,.[D,G,].D,,.[D,G,] | .G,,.[D,G,].D,,.[D,G,] | .B,,.[F,B,]
+.G,,.[D,G,].D,,.[D,G,] | .G,,.[D,G,].D,,.[D,G,] | .B,,.[F,B,].F,,.[F,B,] | 
 V:1 %2
 (Gd).c.B | (G2 A2) | (F2 A2) | (c3 B) |
