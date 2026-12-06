@@ -6,7 +6,10 @@ C:Sergei Prokofiev
 M:2/4
 L:1/8
 Q:1/4=100
-%%score {1|2}
-V:1 cleft=
-V:2
+%%score {(1 2)|3}
+V:1 cleft=treble stems=up
+V:2 cleft=treble stems=down
+V:3 cleft=bass
 K:C
+V:1 %1
+z (^fga) | (_b2 | c'2) | _d' |
