@@ -4,9 +4,12 @@ C:Christopher MacCarthy
 M:2/2
 L:1/8
 Q:1/2=100
-%%score {1|2}
-V:1 cleft=treble
-V:2 cleft=bass
+%%score {(1 2)|(3 4)}
+V:1 cleft=treble stems=up
+V:2 cleft=treble stems=down
+V:3 cleft=bass stems=up
+V:4 cleft=bass stems=down
 K:Eb
 V:1 %1
-(G>A .G2) (A>B .A2) | (B>c .B2) (c>B .A2) || (G>A .G2) (G>F .G2) | .G2 .A2
+(G>A .G2) (A>B .A2) | (B>c .B2) (c>B .A2) || (G>A .G2) (G>F .G2) | .G2 .A2 E>B .G2 |
+V:2 %1
