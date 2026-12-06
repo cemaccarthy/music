@@ -16,4 +16,4 @@ z (^fga) | (_b4 | c'4) | _d'4 |
 V:2 %1
 z (^FGA) | ([_B_eg]4 | [ceg]4) | [_df_a]4 |
 V:3 %1
-z2 [^C,,C,][B,,,B,,]
+z2 ([^C,,^C,][B,,,B,,]) & | z [_B,_E][EG][B,E] | z [CE][EG][CE] | z [_DF][F_A][DF] |
