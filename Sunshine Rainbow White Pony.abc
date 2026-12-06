@@ -12,8 +12,8 @@ V:2 cleft=treble stems=down
 V:3 cleft=bass
 K:C
 V:1 %1
-z (^fga) | (_b4 | c'4) | _d'4 | _d'
+z (^fga) | (_b4 | c'4) | _d'4 | _d'(_b_a_g) |
 V:2 %1
-z (^FGA) | ([_B_eg]4 | [ceg]4) | [_df_a]4 |
+z (^FGA) | ([_B_eg]4 | [ceg]4) | [_df_a]4 | [_d_g_b]([_Bd][_AB][_Gd]) |
 V:3 %1
 z2 ([^C,,^C,][B,,,B,,]) | z [_B,_E][EG][B,E] & [_B,,,_B,,]4 | z [CE][EG][CE] & [_A,,,_A,,]4 | z [_DF][F_A][DF] & [_D,,,_D,,]4 | [_D,,_D,]4 |
