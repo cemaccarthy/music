@@ -28,7 +28,6 @@
   "I'm a Little Teapot.abc": -502,
   "I. Andante moderato.abc": -91,
   "I. Moderato, ma con passione.abc": -10,
-  "II. Adagio.abc": -523,
   "II. Andante.abc": -520,
   "II. – Opus No. 117.abc": -153,
   "III. - Violin Sonata No. 3.abc": -253,
@@ -162,10 +161,6 @@
   "I. Moderato, ma con passione.abc": [
    1795852180,
    1795853607
-  ],
-  "II. Adagio.abc": [
-   1796566414,
-   1796566863
   ],
   "II. Andante.abc": [
    1796558730,
