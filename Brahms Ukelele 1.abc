@@ -11,3 +11,4 @@ V:1 cleft=treble stems=up
 V:2 cleft=treble stems=down
 %%instrument tenor-ukulele
 K:G
+V:1 %1
