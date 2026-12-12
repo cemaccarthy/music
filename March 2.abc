@@ -2,11 +2,11 @@ X:1
 T:March 2
 C:
 M:2/2
-L:1/8
+L:1/4
 Q:1/4=100
 %%score {1|2}
 V:1 cleft=treble
 V:2 cleft=bass
 K:Eb
 V:1 %1
-!trill!g8- & z2 | g8- | g2 
+!trill!g4- & z | g4- | g
