@@ -18,6 +18,6 @@ V:4 cleft=bass name=Bassoon
 V:4 %1
 K:F
 V:1 %1
-z8 | .f.g.a.b .c'2 z2 |
+z8 | .f.g.a.b .c'2 z2 || 
 V:4 %1
 .F,,.G,,.A,,.B,, .C,2 z2 | z8 || .F,,2 z2 z2 .F,,2 | B,,2 G,,2 A,,2 F,,2 |
