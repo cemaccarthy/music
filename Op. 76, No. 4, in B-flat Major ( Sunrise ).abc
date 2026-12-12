@@ -1,0 +1,13 @@
+X:1
+T:Op. 76, No. 4, in B-flat Major ( Sunrise )
+T:I
+C:Joseph Haydn
+M:4/4
+L:1/8
+Q:1/4=100
+%%score [1|2|3|4]
+V:1 cleft=treble
+V:2 cleft=treble
+V:3 cleft=alto
+V:4 clef
+K:Bb
