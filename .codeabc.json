@@ -53,6 +53,7 @@
   "Sad.abc": -506,
   "Short Song.abc": -517,
   "Song for Piano 4.abc": -508,
+  "String Quartet No. 1.abc": -528,
   "String Quartet No. 14.abc": -524,
   "String Quintet No. 2.abc": -378,
   "Sunshine Rainbow White Pony.abc": -522,
@@ -266,6 +267,10 @@
   "Song for Piano 4.abc": [
    1796284659,
    1796432178
+  ],
+  "String Quartet No. 1.abc": [
+   1797055390,
+   1797055398
   ],
   "String Quartet No. 14.abc": [
    1796583494,
