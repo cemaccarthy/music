@@ -17,5 +17,7 @@ V:4 cleft=bass name=Bassoon
 %%instrument bassoon
 V:4 %1
 K:F
+V:1 %1
+
 V:4 %1
-.F,,.G,,.A,,.B,, .C,2 z2 | z8 | .F,,2 z2 z2 .F,,2 | G,,
+.F,,.G,,.A,,.B,, .C,2 z2 | z8 || .F,,2 z2 z2 .F,,2 | B,,2 G,,2 A,,2 F,,2 |
