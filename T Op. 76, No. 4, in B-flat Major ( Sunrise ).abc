@@ -4,7 +4,7 @@ T:III
 C:Joseph Haydn
 M:3/4
 L:1/8
-Q:1/4=100
+Q:1/4=130
 %%score [1|2|3|4]
 V:1 cleft=treble
 V:2 cleft=treble
@@ -12,4 +12,4 @@ V:3 cleft=alto
 V:4 cleft=bass
 K:Bb
 V:1 %1
-(AB) |
+(AB) | (AB)(AB)(dB) | 
