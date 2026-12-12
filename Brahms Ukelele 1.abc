@@ -1,0 +1,13 @@
+%%tuning G, C E A
+X:1
+T:Brahms Ukelele 1
+C:Johannes Brahms
+M:6/8
+L:1/8
+Q:1/8=100
+%%score (1 2)
+V:1 cleft=treble stems=up
+%%instrument tenor-ukulele
+V:2 cleft=treble stems=down
+%%instrument tenor-ukulele
+K:

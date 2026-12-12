@@ -19,6 +19,7 @@
   "Ballade No. 4.abc": -36,
   "Ballade No. 6.abc": -276,
   "Brahms String Quartet No. 1, Mov. 1.abc": -496.5,
+  "Brahms Ukelele 1.abc": -531,
   "Breighann.abc": -511,
   "Clarinet Quintet.abc": -406,
   "Clarinetv.abc": -523,
@@ -133,6 +134,10 @@
   "Brahms String Quartet No. 1, Mov. 1.abc": [
    1795922053,
    1795922053
+  ],
+  "Brahms Ukelele 1.abc": [
+   1797090695,
+   1797090717
   ],
   "Breighann.abc": [
    1796301256,
