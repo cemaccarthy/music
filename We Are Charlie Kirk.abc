@@ -8,7 +8,9 @@ V:1 cleft=treble
 V:2 cleft=bass stems=up
 V:3 cleft=bass stems=down
 K:C
+V:1 %1
+
 V:2 %1
-A,,E,CE, C2 E,2 | G,,E,B,E, B,2 E,2 | F,,C,A,C, A,2 C,2 | E,,E,^G,E, G,2 |
+A,,E,CE, C2 E,2 | G,,E,B,E, B,2 E,2 | F,,C,A,C, A,2 C,2 | E,,E,^G,E, G,4 |
 V:3 %1
-A,,,4 C,4 | G,,,
+A,,,4 C,4 | G,,,4 B,,4 | F,,,4 A,,4 | E,,,4 [^G,,E,]4 |
