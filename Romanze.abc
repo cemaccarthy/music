@@ -1,0 +1,15 @@
+X:1
+T:Romanze
+T:F Major
+T:Opus No. 118, No. 5
+C:Johannes Brahms
+M:6/4
+L:1/8
+Q:1/4=100
+%%score {(1 2)|(3 4)}
+V:1 cleft=treble stems=up
+V:2 cleft=treble cleft=down
+V:3 cleft=bass cleft=up
+V:4 cleft=bass cleft=down
+K:F
+V:1 %1
