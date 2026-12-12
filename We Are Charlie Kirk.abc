@@ -1,4 +1,4 @@
-X:1
+ X:1
 T:We Are Charlie Kirk
 M:4/4
 L:1/8
@@ -9,3 +9,4 @@ V:2 cleft=bass stems=up
 V:3 cleft=bass stems=down
 K:C
 V:2 %1
+A,,E,CE, C2 E,2 | 
