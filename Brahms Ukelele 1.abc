@@ -12,4 +12,5 @@ V:2 cleft=treble stems=down
 %%instrument tenor-ukulele
 K:G
 V:1 %1
-z2 z B | B z/ B/ B z/ B/ | edBG | a
+z2 z B | B z/ B/ B z/ B/ | edBG | A2- A z |
+V:2 %1
