@@ -3,4 +3,9 @@ T:We Are Charlie Kirk
 M:4/4
 L:1/8
 Q:1/4=100
+%%score {1|(2 3)}
+V:1 cleft=treble
+V:2 cleft=bass stems=up
+V:3 cleft=bass stems=down
 K:C
+V:2 %1
