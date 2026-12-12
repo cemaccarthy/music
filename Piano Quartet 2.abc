@@ -1,6 +1,6 @@
 X:1
-T:Suite No. 1 For 
-T:Arrnaged for Wind Quartet
+T:Suite No. 2
+T:Arranaged for Wind Quartet
 C:Gustav Holst
 C:Arr. Christopher MacCarthy
 M:4/4
@@ -17,7 +17,5 @@ V:4 cleft=bass name=Bassoon
 %%instrument bassoon
 K:D
 V:1 %1
-!p! !-!a'2 !-!a2 !-!a'2 !-!a2 | !-!a'2 !-!a2 !-!a'2 !-!a2 | !-!a'2 !-!a2 !-!a'2 !-!a2 | !-!a'2 !-!a2 !-!a'2 !-!a2 |
-V:2 %1
-z8 | !p! (F>D) E2 (F>D.E).F | (G>B) !-!A2 (d>F) !-!A2 |
+
 
