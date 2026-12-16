@@ -69,8 +69,7 @@
   "The Jazz Man.abc": -512,
   "Ugly Beauty.abc": -66,
   "Untitled.abc": -55,
-  "test.abc": -498.5,
-  "we are charlie kirk.abc": -533
+  "test.abc": -498.5
  },
  "times": {
   "ABC 4.abc": [
@@ -340,10 +339,6 @@
   "test.abc": [
    1796035634,
    1797094718
-  ],
-  "we are charlie kirk.abc": [
-   1797408291,
-   1797408340
   ]
  }
 }
