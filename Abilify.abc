@@ -10,7 +10,7 @@ V:1 cleft=treble name="Alto Saxophone 1"
 %%instrument alto saxophone
 V:2 cleft=treble name="Alto Saxophone 2"
 %%instrument alto saxophone
-V:3 cleft=treble name="Tenor Saxophone" transpose=-8
+V:3 cleft=treble name="Tenor Saxophone" transpose=-7
 %%instrument tenor saxophone
 V:4 cleft=bass name="Baritone Saxophone"
 %%instrument baritone saxophone
@@ -20,4 +20,4 @@ V:1 %1
 V:2 %1
 !p! (A,!<(!B,C) !<)!!mp! .A, |: z .F (!-!!^!E.F) | z .F (!-!!^!A.F) | z .F (!-!!^!B,.F) |
 V:3
-!p! (F!<(!EF) !<)!!mp! .F, |:
+!p! (F!<(!EF) !<)!!mp! .F |:
