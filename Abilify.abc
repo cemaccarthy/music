@@ -7,9 +7,14 @@ L:1/8
 Q:1/4=100
 %%score [1|2|3|4]
 V:1 cleft=treble name="Alto Saxophone 1"
+%%instrument alto saxophone
 V:2 cleft=treble name="Alto Saxophone 2"
+%%instrument alto saxophone
 V:3 cleft=treble name="Tenor Saxophone" transpose=-8
+%%instrument tenor saxophone
 V:4 cleft=bass name="Baritone Saxophone"
+%%instrument baritone saxophone
 K:Eb
-V:1
+V:1 %1
+
 
