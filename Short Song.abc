@@ -3,7 +3,7 @@ T:Short Song
 C:Christopher MacCarthy
 M:2/2
 L:1/8
-Q:1/2=100e
+G<<Q:1/2=100e
 %%score {1|2} 3
 V:1 celft=treble
 %%instrument piano
