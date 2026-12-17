@@ -1,0 +1,60 @@
+X:1
+T:Suite for 4 Clarinets - March
+C:Christopher MacCarthy.
+M:4/4
+L:1/8
+Q:1/4=135
+%%score 1 2 3 4
+K:Eb
+V:1 clef=treble nm="Clarinet in Bb"
+%%MIDI program 71
+V:2 clef=treble nm="Clarinet in Bb"
+%%MIDI program 71
+V:3 clef=treble nm="Clarinet in Bb"
+%%MIDI program 71
+V:4 clef=bass-8 nm="Bass Clarinet"
+%%MIDI program 71
+V:1
+!>!A2 .c2 !>!A2 .c2 | (!>!A3/2.B/)(!>!A3/2.B/) A2 e2 | (!mf!G3/2.A/)(G3/2.A/) (BA)(EF) |
+(G3/2.E/)(F3/2.D/) (EG !tenuto!D3/2)F/ | (G3/2.A/)(G3/2.A/) (BA)(EF) | (G3/2.E/)(F3/2.B/) !<(!.c.c !tenuto!d2 |
+(!<)!!f!e3/2.c/)Bc (e3/2.d/)fB | (e3/2.c/)Bc e3/2(D/EF) | (G3/2.A/)(G3/2.A/) (BA)(EF) |
+(G3/2.E/)(F3/2.B/) .c.c e2 | (c3/2.e/) c z (G3/2.A/)(GB) | c3/2e/ c2 G3/2A/ G2 |
+c3/2.e/ c2 d3/2f/ d2 | e3/2.g/ e2 e3/2g/ e2 | (f/e/d c3/2)(e/c3/2e/ c2) |
+(f/e/d c3/2)(e/c3/2e/ c)=B | (c2 ce d2) (c.=B) | (c2 ce d2) (c.=B) |
+(f/e/d c3/2)(e/c3/2e/ c2) | (f/e/d c3/2)(e/c3/2e/ c)=B | (c2 ce d2) (c.=B) |
+(c2 ce d2) (c.=B) | (gf).e.d (c_B).A.G | A/G/F GB A/G/F B2 |
+F/G/=A/c/ de g2 dg | F/G/=A/c/ de g2 dg | (!mf!d3/2.e/)(d3/2.e/) (fe)(Bc) |
+(d3/2.B/)(c3/2.=A/) (Bd !tenuto!A3/2)c/ | (d3/2.e/)(d3/2.e/) (fe)(Bc) | (d3/2.B/)(c3/2.f/) !<(!.g.g !<)!!tenuto!=a2 |
+V:2
+!>!.F2 .F2 !>!.F2 .F2 | .F2 .F2 F2 G2 | !mf!z .E z .E z .E z .D |
+z .E z .E z .E z .C | z .E z .E z .E z .D | z .E z .E !<(!.E2 !tenuto!F2 |
+!<)!!f!z .G z .G z .G z .F | z .G z .G z .G z .A | z .E z .E z .E z .D |
+z .E z .E .E z B2 | G8 | G8 |
+F8 | G4 A2 c2 | !tenuto!C2 .C.G !tenuto!C2 .C.G |
+!tenuto!C2 .C.G !tenuto!C2 .C.G | (F/G/F E3/2)C/F3/2G,/ ED | (F/G/F E3/2)C/F3/2G,/ ED |
+!tenuto!C2 .C.G !tenuto!C2 .C.G | !tenuto!C2 .C.G !tenuto!C2 .C.G | (F/G/F E3/2)C/F3/2G,/ ED |
+(F/G/F E3/2)C/F3/2G,/ ED | F/G/F GC F/G/F CE | (GF).E.D (CB,).G,.B, |
+F2 B2 G3 =A | F2 B2 G3 =A | !mf!z .B z .B z .B z .=A |
+z .B z .B z .B z .G | z .B z .B z .B z .=A | z .B z .B !<(!.B2 !<)!!tenuto!c2 |
+V:3
+!>!.B,2 .B,2 !>!.B,2 .B,2 | .B,2 .B,2 C2 B,2 | !mf!z .C z .C z .C z .A, |
+z .C z .C z .C z .G, | z .C z .C z .C z .B, | z .C z .C !<(!.C2 !tenuto!B,2 |
+!<)!!f!z .C z .C z .C z .C | z .C z .C z .C z .D | z .C z .C z .C z .B, |
+z .C z .C .C z G2 | C8 | E8 |
+A,8 | B,4 E2 G2 | G,/A,/G,- G,4 E,2 |
+G,/A,/G,- G,4 F,2 | C/B,/C- C4 F,G, | C/B,/C- C4 F,G, |
+G,/A,/G,- G,4 E,2 | G,/A,/G,- G,4 F,2 | C/B,/C- C4 F,G, |
+C/B,/C- C4 F,G, | z8 | z8 |
+G,4 =A,3 E | G,4 =A,3 E | !mf!z .G z .G z .G z .E |
+z .G z .G z .G z .D | z .G z .G z .G z .F | z .G z .G !<(!.G2 !<)!!tenuto!F2 |
+V:4
+!>!.E,,2 .E,,2 !>!.E,,2 .E,,2 | .E,,2 .E,,2 F,,2 E,,2 | !mf!C, z G,, z C, z A,, z |
+C, z G,, z C, z C,, z | C, z G,, z C, z A,, z | C, z G,, z !<(!.C,2 !tenuto!D,2 |
+!<)!!f!E, z B,, z E, z D, z | E, z B,, z E, z C, z | C, z G,, z C, z A,, z |
+C, z G,, z C, z E,,2 | !wedge!F,,!wedge!A,,!wedge!C,!wedge!E, !wedge!G,!wedge!E,!wedge!C,!wedge!G,, | !wedge!F,,!wedge!A,,!wedge!C,!wedge!E, !wedge!G,!wedge!E,!wedge!C,!wedge!G,, |
+!wedge!A,,!wedge!C,!wedge!E,!wedge!A, !wedge!B,!wedge!G,!wedge!E,!wedge!B, | !wedge!B,,!wedge!D,!wedge!F,!wedge!A, !wedge!C!wedge!A,!wedge!C!wedge!D | (E,,2 C,2) .E,2 .C,2 |
+(E,,2 C,2) .E,2 .C,2 | (C,,2 G,,2) .A,,2 .G,,2 | (C,,2 G,,2) .A,,2 .G,,2 |
+(E,,2 C,2) .E,2 .C,2 | (E,,2 C,2) .E,2 .C,2 | (C,,2 G,,2) .A,,2 .G,,2 |
+(C,,2 G,,2) .A,,2 .G,,2 | (F,,2 C,2) .F,2 .C,2 | (F,,2 C,2) .F,2 .C,2 |
+G,,4 G,4 | G,,4 G,4 | !mf!G, z D, z G, z E, z |
+G, z D, z G, z G,, z | G, z D, z G, z E, z | G, z D, z !<(!.G,2 !<)!!tenuto!=A,2 |
