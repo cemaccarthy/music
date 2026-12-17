@@ -14,7 +14,7 @@ V:3 cleft=treble name="Tenor Saxophone" transpose=-8
 %%instrument tenor saxophone
 V:4 cleft=bass name="Baritone Saxophone"
 %%instrument baritone saxophone
-K:Eb
+K:Ab
 V:1 %1
-!p! (F!<(!EF) !<)!!mp! .C |: .F.A c/
+!p! (F!<(!EF) !<)!!mp! .C |: .F.A (c/d/.c) | .F.A 
 
