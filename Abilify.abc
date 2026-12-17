@@ -1,5 +1,4 @@
-X:1
-T:Abilify
+X:1T:Abilify
 T:For Sax Quartet
 C:Christopher MacCarthy
 M:2/4
@@ -16,5 +15,5 @@ V:4 cleft=bass name="Baritone Saxophone"
 %%instrument baritone saxophone
 K:Eb
 V:1 %1
-!p! !<(!!(FEF) !mp! .C |
+!p! (F!<(!EF) !<)!!mp! .C |
 
