@@ -1,0 +1,89 @@
+X:1
+T:Atomoxetine
+C:Christopher MacCarthy
+M:2/4
+L:1/8
+Q:1/4=130
+%%score {1 | (2 3 4)}
+K:G
+V:1 clef=treble nm="Erard Grand Piano, 1837"
+%%MIDI program 0
+V:2 clef=bass
+V:3 clef=bass
+V:4 clef=bass
+V:1
+E z z .E | B, z z .B, | E z z .E | B, z z .B, |
+D z z .D | B, z z .B, | D z z .D |[1 B, z z .B, :|
+|:[2 B, z (EG) | !>!.B!>!.B (GF) | !>!.E!>!.E (EG) | !>!.B(c/B/) (GF) |
+!>!.E!>!.E (DC) | !>!.B,(G,/A,/) (F,A,) | !>!.B,!>!.B, (DC) | !marcato!.B,(G,/A,/ F,)A, |
+[1 !>!.B,!>!.B, (EG) :|[2 !>!.B,!>!.B, !>!.A,!>!.F, | .E, !fermata!z (!mf!!<(![Ee][Ff]) |: ([Gg][Aa]) ([Bb][cc']) |
+(!<)!!f![ee'][Bb] [ee']2) | ([ee'][gg'] [ee']2) | !arpeggio![G,EB] z ([ee']2 | [dd']2 [Bb]2) |
+({g}[Bb][cc'] [Bb]2) | ({f}[Gg][dd'] [Bb]2) |[1 !arpeggio![B,FB] z ([Bb]2 | [Aa]2 [dd']2) :|
+[2 !>(![A,Fc]2 [Bb]2 |: !>)!!mf![Aa]2 (EG) | !>!.B!>!.B (GF) | !>!.E!>!.E (EG) |
+!>!.B(c/B/) (GF) | !>!.E!>!.E (DC) | !>!.B,(G,/A,/ F,)A, | !>!.B,!>!.B, (DC) |
+!marcato!.B,(G,/A,/ F,)A, |[1 !>!.B,!>!.B, (EG) :|[2 !>!.B,!>!.B, !>!.A,!>!.F, | .E, !fermata!z (!mp!!<(![Ee][Ff]) |
+([Gg][Aa]) ([Bb][cc']) || [K:Bm] (!<)!!mf![ee'][Bb] [ee']2) | ([ee'][ff'] [ee']2) | !arpeggio![G,EB] z ([ee']2 |
+[Bb]2 [Aa]2) | Gd B2 | Fd B2 | [B,B]2 z2 :|
+z4 |[1 z4 ::[2 z4 | [K:D] z4 |
+z4 | z4 | z4 | z4 |
+z4 | z4 | z4 :| (3:2:3B,A,D B,2 |
+G2 D2 | (3:2:3!<(!EB,G E2 |: A3/2^G/ F2 | [K:E] (3:2:3(!<)!!mp!GFB) (GC) |
+!tenuto!D2 !>!!tenuto!D2 | (3:2:3(GFB) (GC) | !tenuto!D2 !>!!tenuto!D2 | (3:2:3(dGg) (dG) |
+(3:2:3(cFf) (cF) | (3:2:3(FDB) (FC) | !tenuto!B,2 !>!!tenuto!B,2 :| z4 |
+V:2
+z4 | z4 | z4 | z4 |
+z4 | z4 | z4 |[1 z4 :|
+|:[2 z4 | z4 | z4 | z4 |
+z4 | z4 | z4 | z4 |
+[1 z4 :|[2 z4 | z4 |: z4 |
+z4 | z4 | z4 | z4 |
+z4 | z4 |[1 z4 | z4 :|
+[2 z4 |: z4 | z4 | z4 |
+z4 | z4 | z4 | z4 |
+z4 |[1 z4 :|[2 z4 | z4 |
+z4 || [K:Bm] z4 | z4 | z4 |
+z4 | z4 | z4 | z4 :|
+z4 |[1 z4 ::[2 z4 | [K:D] z4 |
+z4 | z4 | z4 | z4 |
+z4 | z4 | z4 :| z4 |
+z4 | z4 |: z4 | [K:E] z4 |
+z4 | z4 | z4 | z4 |
+z4 | z4 | z4 :| z4 |
+V:3
+[E,,E,] z !tenuto![B,D] .[E,,E,] | [B,,,B,,] z !tenuto![B,D] .[B,,,B,,] | [E,,E,] z !tenuto![B,D] .[E,,E,] | [B,,,B,,] z !tenuto![B,D] .[B,,,B,,] |
+[D,,D,] z !tenuto![DE] .[D,,D,] | [B,,,B,,] z !tenuto![B,G] .[B,,,B,,] | [D,,D,] z !tenuto![DE] .[D,,D,] |[1 [B,,,B,,] z !tenuto![B,G] .[B,,,B,,] :|
+|:[2 [B,,,B,,] z .[A,,,A,,] z | [E,,E,] z [B,D] .[E,,E,] | [B,,,B,,] z [B,D] .[B,,,B,,] | [E,,E,] z [B,D] .[E,,E,] |
+[B,,,B,,] z [B,D] .[B,,,B,,] | [D,,D,] z [DE] .[D,,D,] | [B,,,B,,] z [B,G] .[B,,,B,,] | [D,,D,] z [DE] .[D,,D,] |
+[1 [B,,,B,,] z [B,G] .[B,,,B,,] :|[2 .[B,,,B,,] z .[D,,D,] z | .E,, !fermata!z (!mf!!<(!E,[C,C]) |: ([B,,B,][A,,A,]) ([G,,G,][F,,F,]) |
+!<)!!ped!!f![E,,E,]2 [B,D] [E,,E,] | !ped-up!!ped![B,,,B,,]2 [B,D] [B,,,B,,] | !ped-up!!ped![E,,E,]2 [B,D] [E,,E,] | !ped-up!!ped![B,,,B,,]2 [B,D] [B,,,B,,] |
+!ped-up!!ped![D,,D,]2 [DE] [D,,D,] | !ped-up!!ped![B,,,B,,]2 [B,G] [B,,,B,,] |[1 !ped-up!!ped![D,,D,]2 [DE] [D,,D,] | !ped-up!!ped![B,,,B,,]2 [B,G] [B,,,B,,] :|
+[2 !ped-up!!>(!!>!.[D,,D,] z [DE] [D,,D,G,] |: !>)!!mf![B,,,B,,] z [B,G] [B,,,B,,] | [E,,E,] z [B,D] .[E,,E,] | [B,,,B,,] z [B,D] .[B,,,B,,] |
+[E,,E,] z [B,D] .[E,,E,] | [B,,,B,,] z [B,D] .[B,,,B,,] | [D,,D,] z [DE] .[D,,D,] | [B,,,B,,] z [B,G] .[B,,,B,,] |
+[D,,D,] z [DE] .[D,,D,] |[1 [B,,,B,,] z [B,G] .[B,,,B,,] :|[2 .[B,,,B,,] z .[D,,D,] z | .E,, !fermata!z (!mp!!<(!E,[C,C]) |
+([B,,B,][A,,A,]) ([G,,G,][F,,F,]) || [K:Bm] !<)!!mf![B,,,B,,] z z [B,,,B,,] | [B,,,B,,] z z [B,,,B,,] | z4 |
+z4 | z4 | z4 | z4 :|
+x4 |[1 x4 ::[2 x4 | [K:D] x4 |
+x4 | x4 | x4 | x4 |
+x4 | x4 | x4 :| G,,G,D,G, |
+D,,D,B,,D, | !<(!E,,E,B,,E, |: F,,F,^D,F, | [K:E] !<)!!mp!G,2 G,2 |
+B,2 B,2 | G,2 G,2 | B,2 B,2 | x4 |
+x4 | B,2 B,2 | F,2 F,2 :| F,2 F,2 |
+V:4
+x4 | x4 | x4 | x4 |
+x4 | x4 | x4 |[1 x4 :|
+|:[2 x4 | x4 | x4 | x4 |
+x4 | x4 | x4 | x4 |
+[1 x4 :|[2 x4 | x4 |: x4 |
+x4 | x4 | x4 | x4 |
+x4 | x4 |[1 x4 | x4 :|
+[2 x4 |: x4 | x4 | x4 |
+x4 | x4 | x4 | x4 |
+x4 |[1 x4 :|[2 x4 | x4 |
+x4 || [K:Bm] x4 | x4 | x4 |
+x4 | x4 | x4 | x4 :|
+x4 |[1 x4 ::[2 x4 | [K:D] x4 |
+x4 | x4 | x4 | x4 |
+x4 | x4 | x4 :| x4 |
+x4 | x4 |: x4 | [K:E] (G,,D,B,,D,) |
+(B,,F,D,F,) | (G,,D,B,,D,) | (B,,F,D,F,) | (F,,F,D,F,) |
+(E,,E,C,E,) | (B,,F,D,F,) | (F,,D,B,,D,) :| (F,,C,A,,C,) |
