@@ -1,9 +1,10 @@
-X:1T:Abilify
+X:1
+T:Abilify
 T:For Sax Quartet
 C:Christopher MacCarthy
 M:2/4
 L:1/8
-Q:1/4=100
+Q:1/4=120
 %%score [1|2|3|4]
 V:1 cleft=treble name="Alto Saxophone 1"
 %%instrument alto saxophone
@@ -15,5 +16,5 @@ V:4 cleft=bass name="Baritone Saxophone"
 %%instrument baritone saxophone
 K:Eb
 V:1 %1
-!p! (F!<(!EF) !<)!!mp! .C |
+!p! (F!<(!EF) !<)!!mp! .C |: 
 
