@@ -5,19 +5,15 @@ C:Christopher MacCarthy
 M:2/4
 L:1/8
 Q:1/4=120
-%%score [1|2|3|4]
-V:1 cleft=treble name="Alto Saxophone 1"
-%%instrument alto saxophone
-V:2 cleft=treble name="Alto Saxophone 2"
-%%instrument alto saxophone
-V:3 cleft=treble name="Tenor Saxophone" transpose=-14
-%%instrument tenor saxophone
-V:4 cleft=bass name="Baritone Saxophone"
-%%instrument baritone saxophone
+%%score {(1 2)|(3 4)}
+V:1 cleft=treble stems=up
+V:2 cleft=treble stems=down
+V:3 cleft=bass stems=up
+V:4 cleft=bass stems=down
 K:Ab
 V:1 %1
 !p! (F!<(!EF) !<)!!mp! .C |: .F.A (c/d/.c) | .F.A (e/d/.c) | .F.A .E.A |
 V:2 %1
 !p! (A,!<(!B,C) !<)!!mp! .A, |: z .F (!-!!^!E.F) | z .F (!-!!^!A.F) | z .F (!-!!^!B,.F) |
 V:3
-!p! (F!<(!EF) !<)!!mp! .F |: !-!A .c z .c | (c/d/) .c z .c |
+!p! (F,!<(!E,F,) !<)!!mp! .F, |: !-!A, .C z .C | (C/D/) .C z .C | 
