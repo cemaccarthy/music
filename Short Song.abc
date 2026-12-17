@@ -5,7 +5,7 @@ M:2/2
 L:1/8
 Q:1/2=100e
 %%score {1|2} 3
- V:1 celft=treble
+V:1 celft=treble
 V:2 cleft=bass
 K:E
 V:1 %1
