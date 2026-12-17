@@ -11,4 +11,5 @@ K:Gb
 V:1 %1
 z (G,D -D)(B,E- | E)(G,D -D)(B,E- | E)(G,D -D)(B,E- | E)(G,D -D)(B,E- |
 V:2 %1
-!ped! G,,3 D,3 !ped-up! | !ped! G,,3 D,3 !ped-up! | E,,3 B,,3 | E,,3 B,,3 |
+!ped! G,,3 D,3 !ped-up! | !ped! G,,3 D,3 !ped-up! | !ped! E,,3 B,,3 !ped-up! | !ped! E,,3 B,,3 !ped-up! |
+V:1 %2
