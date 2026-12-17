@@ -1,0 +1,96 @@
+X:1
+T:Clarinet Scherzo
+C:Christopher MacCarthy
+M:2/4
+L:1/8
+Q:1/4=80
+%%score 1 2 3 4
+K:G
+V:1 clef=treble nm="Clarinet in Bb"
+V:2 clef=treble nm="Clarinet in Bb"
+V:3 clef=treble nm="Clarinet in Bb"
+V:4 clef=bass-8 nm="Bass Clarinet"
+V:1
+|: E/G/ | (!mf!F/G/F/G/) (BF) | (cB)(BG) | (A/B/A/F/) (DG) |
+(F/G/B/D/) (GE) | (F/G/F/G/) (BF) | (cB)(BG) | (A/B/A/F/) (DG) |
+(F/G/B/D/) (GE) || !mf!B.E e(E/4F/4E/) | A.D d(D/4E/4D/) | f.d f(e/4d/4e/) |
+^c.e c(B/4A/4G/) | (^c/d/c/d/) (fc) | (!tenuto!gf)(!tenuto!fd) | (e/f/e/^c/) (Ad) |
+(^c/d/f/A/) (Bf) || !mf!z .F z .F | z .D z .F | z .A z .A |
+z !<(!.B z !tenuto!f | !<)!!f!z .F z .F | z .D z .F |[1 !mp!z !<(!.A z .A |
+z d !<)!!ff!!>!!tenuto!B2 :|[2 !mp!z !<(!.A z .A |: z B z !<)!!ff!!>!!tenuto!f | [K:Gm] [M:3/8] !mp!z FG |
+z GF | z FG | z !<(!GA | !<)!!mf!z df |
+z dc | z df | z !>(!dc | !>)!!mp!z FG |
+z GF | z FG | z GA | z BB |
+z Bd | z BB | z eb | !mp!z FG |
+z GF | z FG | z !<(!GA | !<)!!mf!z df |
+z dc | z df | z !>(!dc | !>)!!mp!z FG |
+z GF | z FG | z GA | [M:2/8] z2 |
+z2 | z2 | z2 | [M:3/8] !f!z z g |
+z z g | z eg | g3/2g3/2 | !mf!!>(!z z g |
+z z g | !>)!!mp!z BG | !f!.G.d.G | B3 |
+d3 | g3 | d3 | !>!e3- |
+e2 d/4e/4d/4f/4 | !>!e3- | e3 | z3 |
+z3 | z3 |
+V:2
+|: z | !mf!z B, z B, | z E z D | z D z D |
+z D z E | z B, z B, | z E z D | z D z D |
+z D z E || B,4 | D2 F2 | ^C4 |
+G2 E2 | z (F z F) | z (B z A) | z (^c z B) |
+z (A z .F) || (!f!B,/.^C/)(B,/.C/) (DF) | (BG) F z | (EF G/B/F) |
+(E/G/!<(!E/D/) B,B, | (!<)!!ff!B,/.^C/)(B,/.C/) (DF) | (BG) F z |[1 (!mf!E!<(!F G/B/F) |
+(E/!>!GD/) !<)!!>!!tenuto!F2 :|[2 (!mf!E!<(!F G/B/F) |: (E/!>!GD/) !>!!tenuto!B,!<)!!ff!!>!!tenuto!B, | [K:Gm] [M:3/8] !mp!z DD |
+z DD | z DD | z !<(!DD | !<)!!mf!z BB |
+z GA | z BB | z !>(!BG | !>)!!mp!z DD |
+z DD | z DD | z DD | z FF |
+z GF | z FF | z AB | !mp!z DD |
+z DD | z DD | z !<(!DD | !<)!!mf!z BB |
+z GA | z BB | z !>(!BG | !>)!!mp!z DD |
+z DD | z DD | z DD | [M:2/8] z2 |
+z2 | z2 | z2 | [M:3/8] !f!z Gc |
+z Ac | z Gd | d3/2G3/2 | !mf!!>(!z Gc |
+z Ac | !>)!!mp!z GE | !f!.D.C.D | z3 |
+z3 | z3 | z3 | z3 |
+z3 | z3 | z3 | z3 |
+z3 | z3 |
+V:3
+|: z | !mf!E,G,E,G, | D,G,B,G, | F,A,G,B, |
+DB,EB, | E,G,E,G, | D,G,B,G, | F,A,G,B, |
+DB,EB, || G,2 E,2 | F,2 D,2 | A,4 |
+F,2 A,2 | B,DB,D | A,DFD | ^CEDF |
+AFBF || !mf!z F,/4G,/4F,/- F,!>!.B, | z F,/4G,/4F,/- F,!>!.A, | z .D z .^C |
+(B,!<(!^C) ^E,F, | !<)!!f!z F,/4G,/4F,/- F,!>!.B, | z F,/4G,/4F,/- F,!>!.A, |[1 !mp!!<(!z .D z .^C |
+(B,^C) !<)!!>!!tenuto!D2 :|[2 !mp!!<(!z .D z .^C |: (B,^C) !>!!tenuto!^E,!<)!!f!!>!!tenuto!F, | [K:Gm] [M:3/8] !mf!G,3/2F,/G,/A,/ |
+B,2 A, | G,3/2F,/G,/A,/ | !<(!B,/D3/2 C | !<)!!f!F3/2G/F/E/ |
+D3/2E/D/E/ | F3/2G/F/E/ | !>(!D/F3/2 C | !>)!!mf!G,3/2F,/G,/A,/ |
+B,2 A, | G,3/2F,/G,/A,/ | B,/D3/2 C | _D3/2E/D/C/ |
+B,2 C | _D3/2E/D/C/ | B,3/2F/E/C/ | !mf!G,3/2F,/G,/A,/ |
+B,2 A, | G,3/2F,/G,/A,/ | !<(!B,/D3/2 C | !<)!!f!F3/2G/F/E/ |
+D3/2E/D/E/ | F3/2G/F/E/ | !>(!D/F3/2 C | !>)!!mf!G,3/2F,/G,/A,/ |
+B,2 A, | G,3/2F,/G,/A,/ | B,/D3/2 C | [M:2/8] FE |
+FC | FE | FC | [M:3/8] !ff!B,3/2G/A/G/ |
+A,3/2G/A/G/ | G,3/2G/A/G/ | G,3/2B/A/G/ | !f!!>(!B,3/2G/A/G/ |
+A,3/2G/A/G/ | !>)!!mp!G,3/2G/A/G/ | !f!.B,.B,.B, | z3 |
+z3 | z3 | z3 | z3 |
+z3 | z3 | z3 | z3 |
+z3 | z3 |
+V:4
+|: z | !mf!E,, z E,, z | D,, z B,, z | F,, z G,, z |
+D,, z E, z | E,, z E,, z | D,, z B,, z | F,, z G,, z |
+D,, z E, z || (!mf!E,,/.F,,/)(G,,/.A,,/) .B,,.E, | .D,.A,,.A,,.F,, | (F,,/.G,,/)(A,,/.B,,/) .A,.F, |
+D,,A,, E,2 | B,,,4 | ^C,,2 D,,2 | E,,4 |
+G,,2 A,,2 || !mf!B,,.F, F,,.F, | B,,.F, F,,.F, | ^C,!marcato!.F,/!marcato!.F,/ F,,.F, |
+^C,,!<(!!marcato!.D,/!marcato!.D,/ ^C,F,, | !<)!!f!B,,!marcato!.F, F,,!marcato!.F, | B,,!marcato!.F, F,,!marcato!.F, |[1 !mp!!<(!^C,!>!.F,/!>!.F,/ F,,!marcato!.F, |
+F,,!<)!!>!.D, !f!!>!!tenuto!B,,2 :|[2 !mp!!<(!^C,!>!.F,/!>!.F,/ F,,!marcato!.F, |: ^C,,!>!.D,/!>!.D,/ !>!!tenuto!^C,!<)!!f!!>!!tenuto!F,, | [K:Gm] [M:3/8] !mp!G,,G,G, |
+D,G,G, | G,,G,G, | !<(!D,G,G, | !<)!!mf!B,,B,B, |
+D,B,B, | B,,B,B, | !>(!D,B,B, | !>)!!mp!G,,G,G, |
+D,G,G, | G,,G,G, | D,G,G, | _D,B,B, |
+G,,G,G, | _D,B,B, | =D,A,A, | !mp!G,,G,G, |
+D,G,G, | G,,G,G, | !<(!D,G,G, | !<)!!mf!B,,B,B, |
+D,B,B, | B,,B,B, | !>(!D,B,B, | !>)!!mp!G,,G,G, |
+D,G,G, | G,,G,G, | D,G,G, | [M:2/8] z2 |
+z2 | z2 | z2 | [M:3/8] !f!E,3/2 z3/2 |
+D,3/2 z3/2 | G,,3/2 z3/2 | G,,A,,G,, | !mf!!>(!E,3/2 z3/2 |
+D,3/2 z3/2 | !>)!!mp!G,,3/2 z3/2 | !f!.G,,.D,.G,, | !f!G,,3/2F,,/G,,/A,,/ |
+B,,2 D,, | G,,3/2F,,/G,,/A,,/ | B,,/D,,3/2 G,, | F,,3/2C,/F,/C/ |
+_G,_D,_G,, | F,,3/2C,/F,/C/ | _G,_D,_G,, | z3 |
+z3 | z3 |
