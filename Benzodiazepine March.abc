@@ -9,7 +9,8 @@ V:1 cleft=treble stems=up
 V:2 cleft=treble stems=down
 V:3 cleft=bass
 K:Bb
-V:1
-!mp! z2 .A.B .A.B !-!A2 | z2 .A.c .A.c !-!A2 | !p! z2 !<(!.A.B .A.B !-!A2 | .B2 .A2 !-!!>!G2 .A2!<)! |
-V:2
-!-!!>!D2 z2 z4 | !-!!>!E2 z2 z4 | !-!!>!D2 z2 z4 | 
+V:1 %1
+!mp! z2 .A.B .A.B !-!A2 | z2 .A.c .A.c !-!A2 | !p! z2 !<(!.A.B .A.B !-!A2 | !>!.B2 .A2 !-!!>!G2 .A2!<)! |
+V:2 %1
+!-!!>!D2 z2 z4 | !-!!>!E2 z2 z4 | !-!!>!D2 z2 z4 | !>!.E2 .F2 !-!!>!E2 .F2 |
+V:3 %1
