@@ -3,7 +3,7 @@ T:ABC Real
 C:
 M:6/8
 L:1/8
-Q:1/4=100
+Q:1/3=80
 %%score {1|2}
 V:1 cleft=treble
 V:2 cleft=bass
@@ -11,7 +11,7 @@ K:Gb
 V:1 %1
 z (G,D -D)(B,E- | E)(G,D -D)(B,E- | E)(G,D -D)(B,E- | E)(G,D -D)(B,E- |
 V:2 %1
-!ped! G,,3 D,3 !ped-up! | !ped! G,,3 D,3 !ped-up! | !ped! E,,3 B,,3 !ped-up! | !ped! E,,3 B,,3 !ped-up! |
+!ped! (G,,3 D,3) !ped-up! | !ped! (G,,3 D,3) !ped-up! | !ped! (E,,3 B,,3) !ped-up! | !ped! (E,,3 B,,3) !ped-up! |
 V:1 %2
 E)(G,E ADB- | B)(G,E ADB- | B)(G,E ADB- | B)(G,E AdB) :|
 V:2 %2
