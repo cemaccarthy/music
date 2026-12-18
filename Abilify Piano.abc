@@ -9,5 +9,5 @@ V:1 cleft=treble
 V:2 cleft=bass stems=up
 V:3 cleft=bass stems=down
 K:Ab
-V:1
-(FEF) .C | .F.A (c/d/.c)
+V:1 %1
+(FEF) .C | .F.A (c/d/.c) | 
