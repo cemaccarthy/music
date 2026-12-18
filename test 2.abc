@@ -1,0 +1,12 @@
+X:1
+T:test 2
+C:Christopher MacCarthy
+M:2/2
+L:1/8
+Q:1/2=100
+V:1 celft=treble
+K:E
+V:1 %1
+.E2 .B2 (G>E) .F2 | (G>Bc>e) .c2 .B2 | .c2 .c2 (B>e) .c2 | (e>ge>d) .c2 .B2 |
+V:1 %2 
+.E2 .B2 (G>E) .F2 | (=G>AB>^^c) .^^f2 .c2 | .e2.e2 (=d>a).=g2 | (^g>f^d>a) .b2 .g2 :|
