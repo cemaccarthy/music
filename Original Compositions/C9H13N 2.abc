@@ -3,10 +3,10 @@ T:C9H13N
 C:Christopher MacCarhy
 M:2/4
 L:1/8
-Q:1/4=140
+Q:1/4=150 
 %%score [1 2 3 4]
 V:1 clef=treble nm="Soprano Saxophone"
-%%instrumemt soprano saxophone
+%%instrument soprano saxophone
 V:2 clef=treble nm="Alto Saxophone"
 %%instrument alto saxophone
 V:3 clef=alto nm="Tenor Saxophone"
