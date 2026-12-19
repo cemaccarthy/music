@@ -1,0 +1,16 @@
+X:1
+T:Buprenorphine 2
+C:Unknown Composer
+M:4/4
+L:1/8
+Q:1/4=135
+%%score {1 | 2}
+K:Eb
+V:1 clef=treble
+V:2 clef=bass
+V:1
+(3:2:3!mf!CB,C !tenuto!E z (G3/2E/ A,3/2B,/) | (3:2:3CB,C !tenuto!E z (G3/2E/ A,3/2B,/) | (3:2:3(CEG A) z (c3/2d/e) z |
+!>!.e z .d z/ .B/ ._F z/ .G/ !>!.C z :|
+V:2
+!mf!.C, z .G,, z .D, z .E, z | .C, z .G,, z .D, z .E, z | .A,, z .G,, z .G,, z .F,, z |
+!>!.E,, z z .E,,._D,, z !>!.C,, z :|
