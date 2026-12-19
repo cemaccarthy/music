@@ -9,6 +9,7 @@ V:4 clef=treble
 V:5 clef=bass
 V:6 clef=bass
 V:7 clef=bass
+K:G
 V:3
 z2 E4- | E2 B,2 E2 | D4 D2 | (3:2:3CDC B,2 A,2- |
 A,2 E4- | E2 B,2 E2 | F4 D2 | (3:2:3GFE D2 F2- |
