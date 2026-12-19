@@ -15,12 +15,9 @@
   "Atomoxetine.abc": -120,
   "Ba, Ba Black Sleep.abc": -503,
   "Ba, Ba, Black Sheep.abc": -501,
-  "Ballade No. 1.abc": -231,
   "Ballade No. 2.abc": -351,
   "Ballade No. 3.abc": -171,
-  "Ballade No. 4 2.abc": -136,
   "Ballade No. 4.abc": -36,
-  "Ballade No. 6.abc": -276,
   "Benzodiazepine March - Full score - 01 Flow 1.abc": -534,
   "Benzodiazepine March.abc": -533,
   "Brahms String Quartet No. 1, Mov. 1.abc": -496.5,
@@ -46,9 +43,6 @@
   "Intermezzo 2.abc": -300,
   "Intermezzo 3.abc": -325,
   "Intermezzo 4.abc": -465,
-  "Intermezzo No. 7.abc": -3,
-  "Intermezzo No.3.abc": -435,
-  "Intermezzo.abc": -190,
   "March 2.abc": -530,
   "March from A Love for Three Oranges.abc": -525,
   "March of the Volunteers.abc": -45,
@@ -58,6 +52,12 @@
   "Mr. P.C..abc": -15,
   "NPD.abc": -1,
   "Op. 76, No. 4, in B-flat Major ( Sunrise ).abc": -526,
+  "Original Compositions/Ballade No. 1.abc": -231,
+  "Original Compositions/Ballade No. 4 2.abc": -136,
+  "Original Compositions/Ballade No. 6.abc": -276,
+  "Original Compositions/Intermezzo No. 7.abc": -3,
+  "Original Compositions/Intermezzo No.3.abc": -435,
+  "Original Compositions/Intermezzo.abc": -190,
   "Piano Quartet 2.abc": -518,
   "Piano Quartet No. 1.abc": -505,
   "Piano Quartet.abc": -210,
@@ -132,10 +132,6 @@
    1796042729,
    1796047506
   ],
-  "Ballade No. 1.abc": [
-   1795708195,
-   1795708393
-  ],
   "Ballade No. 2.abc": [
    1795701485,
    1795701485
@@ -144,17 +140,9 @@
    1795708415,
    1796450707
   ],
-  "Ballade No. 4 2.abc": [
-   1795713756,
-   1795849783
-  ],
   "Ballade No. 4.abc": [
    1795833276,
    1795841192
-  ],
-  "Ballade No. 6.abc": [
-   1795701485,
-   1795701485
   ],
   "Benzodiazepine March - Full score - 01 Flow 1.abc": [
    1797492616,
@@ -256,18 +244,6 @@
    1795701178,
    1795701232
   ],
-  "Intermezzo No. 7.abc": [
-   1795866787,
-   1795874126
-  ],
-  "Intermezzo No.3.abc": [
-   1795701485,
-   1795701485
-  ],
-  "Intermezzo.abc": [
-   1795708195,
-   1795708195
-  ],
   "March 2.abc": [
    1797079672,
    1797080008
@@ -303,6 +279,30 @@
   "Op. 76, No. 4, in B-flat Major ( Sunrise ).abc": [
    1797048308,
    1797049006
+  ],
+  "Original Compositions/Ballade No. 1.abc": [
+   1795708195,
+   1795708393
+  ],
+  "Original Compositions/Ballade No. 4 2.abc": [
+   1795713756,
+   1795849783
+  ],
+  "Original Compositions/Ballade No. 6.abc": [
+   1795701485,
+   1795701485
+  ],
+  "Original Compositions/Intermezzo No. 7.abc": [
+   1795866787,
+   1795874126
+  ],
+  "Original Compositions/Intermezzo No.3.abc": [
+   1795701485,
+   1795701485
+  ],
+  "Original Compositions/Intermezzo.abc": [
+   1795708195,
+   1795708195
   ],
   "Piano Quartet 2.abc": [
    1796543095,
