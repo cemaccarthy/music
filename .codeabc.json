@@ -63,6 +63,7 @@
   "Original Compositions/Melatonin.abc": -504,
   "Original Compositions/Short Song.abc": -517,
   "Original Compositions/Song for Piano 4.abc": -508,
+  "Original Compositions/Z6.abc": -548,
   "Original Compositions/test.abc": -498.5,
   "Piano Quartet 2.abc": -518,
   "Piano Quartet No. 1.abc": -505,
@@ -326,6 +327,10 @@
   "Original Compositions/Song for Piano 4.abc": [
    1796284659,
    1796432178
+  ],
+  "Original Compositions/Z6.abc": [
+   1797739869,
+   1797739876
   ],
   "Original Compositions/test.abc": [
    1796035634,
