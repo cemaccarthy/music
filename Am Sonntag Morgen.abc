@@ -2,11 +2,13 @@ X:1
 T:Am Sonntag Morgen
 T:Op. 49, No. 1
 C:Johanness Brahms
+C:Arranged by Max Reger
+P:Solo Piano
 M:2/4
 L:1/8
 Q:1/4=100
 %%score {(1 2)|(3 4)}
-V:1 cleft=treble stems=up
+V:1 cleft=treble stems=up name="Piano"
 V:2 cleft=treble stems=down
 V:3 cleft=bass stems=up
 V:4 cleft=bass stems=down
