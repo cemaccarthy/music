@@ -6,7 +6,7 @@ C:Arranged by Max Reger
 P:Solo Piano
 M:2/4
 L:1/8
-Q:1/4=100 "Andante espressivo"
+Q:1/4=80 "Andante espressivo"
 %%score {(1 2)|(3 4)}
 V:1 cleft=treble stems=up name="Piano"
 V:2 cleft=treble stems=down
@@ -14,4 +14,5 @@ V:3 cleft=bass stems=up
 V:4 cleft=bass stems=down
 K:G
 V:1 %1
-z2 z !-!B | !-!B z/ !-!B/ !-!B z/ !-!B/ | !-![Ee] !-![Dd]
+z2 z !-!B | !-!B z/ !-!B/ !-!B z/ !-!B/ | !-![Ee] !-![Dd] !-!B !-!G |
+V:2 %1
