@@ -13,4 +13,5 @@ V:2 cleft=treble stems=down
 V:3 cleft=bass stems=up
 V:4 cleft=bass stems=down
 K:G
-z
+V:1 %1
+z2 z
