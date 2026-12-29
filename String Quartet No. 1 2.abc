@@ -17,5 +17,5 @@ V:3 cleft=treble transpose=-2 name="B-Flat Clarinet"
 V:4 cleft=bass name="Bassoon"
 %%instrument bassoon
 K:Ab
-V:1 
-(a3 g)
+V:1 %1
+(a3 g) 
