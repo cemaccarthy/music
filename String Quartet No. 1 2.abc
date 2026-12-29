@@ -18,4 +18,6 @@ V:4 cleft=bass name="Bassoon"
 %%instrument bassoon
 K:Ab
 V:1 %1
-!mp! (a3 g) (a3 f/g/) | (a3 g) (a3 f/g/) | (a>c) f2 (
+!mp! (a3 g) (a3 f/g/) | (a3 g) (a3 f/g/) | (a>c') f'2 (e'>f') e'2 | b6 (b>c')
+V:2 %1
+z8 | z8 | z2 (F>G) A4 |
