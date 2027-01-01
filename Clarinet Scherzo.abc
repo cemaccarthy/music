@@ -7,7 +7,7 @@ Q:1/4=80
 %%score 1 2 3 4
 K:G
 V:1 clef=treble nm="Clarinet in Bb"
-%%instrument alto saxophone
+%%instrument space lead
 V:2 clef=treble nm="Clarinet in Bb"
 %%instrument alto saxophone
 V:3 clef=treble nm="Clarinet in Bb"
