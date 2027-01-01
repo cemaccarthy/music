@@ -11,9 +11,9 @@ V:1 clef=treble nm="Clarinet in Bb"
 V:2 clef=treble nm="Clarinet in Bb"
 %%instrument alto saxophone
 V:3 clef=treble nm="Clarinet in Bb"
-%%instrument tenor saxophone
+%%instrument saw 
 V:4 clef=bass nm="Bass Clarinet"
-%%instrument baritone saxophone
+%%instrument analogue bass
 V:1
 |: E/G/ | (!mf!F/G/F/G/) (BF) | (cB)(BG) | (A/B/A/F/) (DG) |
 (F/G/B/D/) (GE) | (F/G/F/G/) (BF) | (cB)(BG) | (A/B/A/F/) (DG) |
