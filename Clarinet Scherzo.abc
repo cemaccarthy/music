@@ -7,7 +7,7 @@ Q:1/4=80
 %%score 1 2 3 4
 K:G
 V:1 clef=treble nm="Clarinet in Bb"
-%%instrument soprano saxophone
+%%instrument alto saxophone
 V:2 clef=treble nm="Clarinet in Bb"
 %%instrument alto saxophone
 V:3 clef=treble nm="Clarinet in Bb"
@@ -21,7 +21,7 @@ V:1
 ^c.e c(B/4A/4G/) | (^c/d/c/d/) (fc) | (!tenuto!gf)(!tenuto!fd) | (e/f/e/^c/) (Ad) |
 (^c/d/f/A/) (Bf) || !mf!z .F z .F | z .D z .F | z .A z .A |
 z !<(!.B z !tenuto!f | !<)!!f!z .F z .F | z .D z .F |[1 !mp!z !<(!.A z .A |
-z d !<)!!ff!!>!!tenuto!B2 :|[2 !mp!z !<(!.A z .A |: z B z !<)!!ff!!>!!tenuto!f | [K:Gm] [M:3/8] !mp!z FG |
+z d !<)!!ff!!>!!t enuto!B2 :|[2 !mp!z !<(!.A z .A |: z B z !<)!!ff!!>!!tenuto!f | [K:Gm] [M:3/8] !mp!z FG |
 z GF | z FG | z !<(!GA | !<)!!mf!z df |
 z dc | z df | z !>(!dc | !>)!!mp!z FG |
 z GF | z FG | z GA | z BB |
