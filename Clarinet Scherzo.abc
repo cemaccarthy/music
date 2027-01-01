@@ -9,9 +9,9 @@ K:G
 V:1 clef=treble nm="Clarinet in Bb"
 %%instrument synth pluck
 V:2 clef=treble nm="Clarinet in Bb"
-%%instrument synth pluck 
+%%instrument analogue bass
 V:3 clef=treble nm="Clarinet in Bb"
-%%instrument synth pluck
+%%instrument analogue bass
 V:4 clef=bass nm="Bass Clarinet"
 %%instrument analogue bass
 V:1
