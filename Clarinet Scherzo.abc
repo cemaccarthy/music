@@ -7,9 +7,13 @@ Q:1/4=80
 %%score 1 2 3 4
 K:G
 V:1 clef=treble nm="Clarinet in Bb"
+%%instrument violin
 V:2 clef=treble nm="Clarinet in Bb"
+%%instrument violin
 V:3 clef=treble nm="Clarinet in Bb"
-V:4 clef=bass-8 nm="Bass Clarinet"
+%%instrument viola
+V:4 clef=bass nm="Bass Clarinet"
+%%instrument cello
 V:1
 |: E/G/ | (!mf!F/G/F/G/) (BF) | (cB)(BG) | (A/B/A/F/) (DG) |
 (F/G/B/D/) (GE) | (F/G/F/G/) (BF) | (cB)(BG) | (A/B/A/F/) (DG) |
