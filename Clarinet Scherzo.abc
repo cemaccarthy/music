@@ -7,7 +7,7 @@ Q:1/4=80
 %%score 1 2 3 4
 K:G
 V:1 clef=treble nm="Clarinet in Bb"
-%%instrument synth pluck
+%%instrument analogue bass
 V:2 clef=treble nm="Clarinet in Bb"
 %%instrument analogue bass
 V:3 clef=treble nm="Clarinet in Bb"
