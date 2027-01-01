@@ -77,6 +77,7 @@
   "String Quartet No. 1 2.abc": -551,
   "String Quartet No. 1.abc": -528,
   "String Quartet No. 14.abc": -524,
+  "String Quartet No. 3.abc": -552,
   "String Quintet No. 2.abc": -378,
   "Suite for 4 Clarinets - March.abc": -537,
   "Sunshine Rainbow White Pony.abc": -522,
@@ -386,6 +387,10 @@
   "String Quartet No. 14.abc": [
    1796583494,
    1796585326
+  ],
+  "String Quartet No. 3.abc": [
+   1798837278,
+   1798837305
   ],
   "String Quintet No. 2.abc": [
    1795701485,
