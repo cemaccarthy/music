@@ -3,6 +3,7 @@ T:BenB
 C:Unknown Composer
 M:3/4
 L:1/8
+Q:120
 %%score {(3 4) | (5 6 7)}
 %%MIDI program 0
 V:4 clef=treble
