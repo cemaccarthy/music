@@ -12,4 +12,8 @@ V:4 cleft=alto
 V:5 cleft=bass
 K:Ab
 V:1 %1
-f3 e c2 B2 |: !>!A2 GA (c2e2) |  !>!A2 GA (c2e2) | !>!F2 EF (
+f3 e c2 B2 |: !>!A2 GA (e2c2) |  !>!A2 GA (e2c2) | !>!F2 EF (c2B2) |
+V:2 %1
+
+V:1 %2
+!>!F2 EF (c2B2) |
