@@ -8,5 +8,6 @@ Q:1/4=100
 V:1 cleft=treble stems=up
 V:2 cleft=treble stems=down
 V:3 cleft=bass
-K:Ab
-!mf! 
+K:Eb
+V:1 %1
+!mf! (c2d2) | 
