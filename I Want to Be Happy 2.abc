@@ -5,9 +5,14 @@ C:Theme By Vincent Youmans
 M:4/4
 L:1/8
 Q:1/4=140
+%%score {1|2}
+V:1 cleft=treble
+V:2 cleft=bass
 K:F
 V:1 %1
-.A2 c4 .A2 | c3 c A>A .c2 | .B2 c4 .B2 | c3 c BBcc |
+.A z c4 .A z | c3 c A>A .c z | .B2 c4 .B2 | c3 c BBcc |
+V:2 %1
+.F,,.[C,A,].A,,[C,A,]
 V:1 %2
 .B2 c4 .B2 | a4 a3 f- | f4 z2 z g/_g/ | f_dcB A c3- |
 V:1 %3
