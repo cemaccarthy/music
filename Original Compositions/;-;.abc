@@ -16,7 +16,7 @@ f3 e c2 B2 |: !>!A2 GA (e2c2) |  !>!A2 GA (e2c2) | !>!F2 EF (c2B2) |
 V:2 %1
 F3 G A2 G2 |: !>!E2 z2 (AGA2) | !>!E2 z2 (AGA2) | !>!C2 z2 (FEF2) |
 V:3 %1
-A,3 B, C2 F2 |:
+A,3 B, C2 2 |:
 V:1 %2
 !>!F2 EF (c2B2) |
 V:2 %2
