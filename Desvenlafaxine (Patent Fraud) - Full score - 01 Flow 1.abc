@@ -10,13 +10,10 @@ K:C#
 V:1 clef=treble
 V:2 clef=bass
 V:1 %1
-(!mf!c/d/.c) z (c/B/ .A) z .B z | (c/d/.c) z (c/B/ d3/2c/).B z | (c/d/.c) z (c/B/ .A) z .B z |
-.[gg'] z .[ee'] z ([dd']3/2[cc']/).[Bb] z |
+(!mf!c/d/.c) z (c/B/ .A) z .B z | (c/d/.c) z (c/B/ d3/2c/).B z | (c/d/.c) z (c/B/ .A) z .B z | .[gg'] z .[ee'] z ([dd']3/2[cc']/).[Bb] z |
 V:2 %1
 .!>![C,,C,] z .[G,E] z .[A,D] z .[G,E].[B,,,B,,] | .!>![A,,,A,,] z .[G,E] z .[A,D] z .[G,E].[B,,,B,,] | .!>![C,,C,] z .[G,E] z .[A,D] z .[G,E] z | .!>![A,,,A,,] z .[G,E] z ([F,D]C).B, z | 
 V:1 %2
-(A/B/.A) z .c .B z .e.d | (c/d/.c) z .e .d z .g.f | (e/d/e/g/).e.f .g/.a/.g.a.c' |
-.[gg'] z .[ee'] z ([dd']3/2[cc']/).[Bb] z :|
+(A/B/.A) z .c .B z .e.d | (c/d/.c) z .e .d z .g.f | (e/d/e/g/).e.f .g/.a/.g.a.c' | .[gg'] z .[ee'] z ([dd']3/2[cc']/).[Bb] z :|
 V:2 %2
-.!>![F,,,F,,] z .[C,A,] z .[D,G,] z .[C,A,].[F,,,F,,] | .!>![G,,,G,,] z .[D,B,] z .[E,A,] z .[D,B,].[B,,,B,,] | .!>![C,,C,] z .[G,E] z .[A,D] z .[G,E].[B,,,B,,] |
-.!>![C,,C,] z .[G,E] z .[A,D] z .[G,E].[B,,,B,,] :|
+.!>![F,,,F,,] z .[C,A,] z .[D,G,] z .[C,A,].[F,,,F,,] | .!>![G,,,G,,] z .[D,B,] z .[E,A,] z .[D,B,].[B,,,B,,] | .!>![C,,C,] z .[G,E] z .[A,D] z .[G,E].[B,,,B,,] | .!>![C,,C,] z .[G,E] z .[A,D] z .[G,E].[B,,,B,,] :|
