@@ -9,5 +9,6 @@ V:1 cleft=treble
 V:2 cleft=treble
 V:3 cleft=alto
 V:4 cleft=alto
-V:5 cleft=a
+V:5 cleft=bass
 K:Ab
+V:1 %1
